@@ -1,0 +1,24 @@
+root = true
+
+[*]
+end_of_line = lf
+insert_final_newline = true
+indent_size = 2
+indent_style = space
+max_line_length = 120
+trim_trailing_whitespace = true
+
+# Markdown files can have flexible indentation for lists
+[*.md]
+indent_size = unset
+
+# The metrics workflow writes these renders, and owns every byte of them: an SVG or the JSON is one long line, and
+# neither ends with a newline.
+[profile/*.{html,json,svg}]
+charset = unset
+end_of_line = unset
+insert_final_newline = unset
+indent_size = unset
+indent_style = unset
+trim_trailing_whitespace = unset
+max_line_length = unset

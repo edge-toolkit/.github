@@ -1,0 +1,407 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="321" viewBox="0 0 480 321" class="">
+  <defs>
+    <style/>
+  </defs>
+  <style>
+    svg{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;font-size:14px;color:#777}.repo-badges .badge.language::before{content:&#34;&#34;;display:inline-block;width:10px;height:10px;margin-right:5px;border-radius:50%;background-color:var(--lang-color,#959da5)}svg.bar{margin:4px 0}@keyframes animation-gauge{from{stroke-dasharray:0 329}}:root{--color-calendar-graph-day-bg:#ebedf0;--color-calendar-graph-day-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-bg:#9be9a8;--color-calendar-graph-day-L2-bg:#40c463;--color-calendar-graph-day-L3-bg:#30a14e;--color-calendar-graph-day-L4-bg:#216e39;--color-calendar-halloween-graph-day-L1-bg:#ffee4a;--color-calendar-halloween-graph-day-L2-bg:#ffc501;--color-calendar-halloween-graph-day-L3-bg:#fe9600;--color-calendar-halloween-graph-day-L4-bg:#03001c;--color-calendar-winter-graph-day-L1-bg:#0a3069;--color-calendar-winter-graph-day-L2-bg:#0969da;--color-calendar-winter-graph-day-L3-bg:#54aeff;--color-calendar-winter-graph-day-L4-bg:#b6e3ff;--color-calendar-graph-day-L4-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L3-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L2-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-border:rgba(27,31,35,0.06)}#metrics-end{width:100%}
+  </style>
+  <style/>
+  <g transform="translate(0,0)" class="plugin-languages" data-plugin="languages">
+    <g data-section="languages">
+      <svg width="100%" height="321" viewBox="0 0 480 321">
+        <g transform="translate(13,9)" fill="#959da5">
+          <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+            <path fill-rule="evenodd" d="M1.5 2.75a.25.25 0 01.25-.25h12.5a.25.25 0 01.25.25v8.5a.25.25 0 01-.25.25h-6.5a.75.75 0 00-.53.22L4.5 14.44v-2.19a.75.75 0 00-.75-.75h-2a.25.25 0 01-.25-.25v-8.5zM1.75 1A1.75 1.75 0 000 2.75v8.5C0 12.216.784 13 1.75 13H3v1.543a1.457 1.457 0 002.487 1.03L8.061 13h6.189A1.75 1.75 0 0016 11.25v-8.5A1.75 1.75 0 0014.25 1H1.75zm5.03 3.47a.75.75 0 010 1.06L5.31 7l1.47 1.47a.75.75 0 01-1.06 1.06l-2-2a.75.75 0 010-1.06l2-2a.75.75 0 011.06 0zm2.44 0a.75.75 0 000 1.06L10.69 7 9.22 8.47a.75.75 0 001.06 1.06l2-2a.75.75 0 000-1.06l-2-2a.75.75 0 00-1.06 0z"/>
+          </svg>
+        </g>
+        <text x="37" y="22" font-size="16" fill="#0366d6">
+          10 Languages
+        </text>
+        <text x="240" y="48" font-size="14" fill="#0366d6" text-anchor="middle">
+          Most used languages
+        </text>
+        <text x="240" y="65" font-size="11" fill="#666666" text-anchor="middle">
+          estimation from 13.5 MB of code in 3 analyzed repositories
+        </text>
+        <g transform="translate(10,79)">
+          <svg class="bar" width="460" height="8" role="img" aria-label="Languages distribution">
+            <title>
+              Languages distribution
+            </title>
+            <mask id="languages-bar-most">
+              <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
+            </mask>
+            <rect mask="url(#languages-bar-most)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
+            <g class="languages-progress">
+              <rect class="language-bar" mask="url(#languages-bar-most)" x="0.00" y="0" width="133.90" height="8" fill="#dea584" data-language="Rust"/>
+              <rect class="language-bar" mask="url(#languages-bar-most)" x="133.90" y="0" width="78.78" height="8" fill="#cccccc" data-language="TOML"/>
+              <rect class="language-bar" mask="url(#languages-bar-most)" x="212.69" y="0" width="74.87" height="8" fill="#cccccc" data-language="YAML"/>
+              <rect class="language-bar" mask="url(#languages-bar-most)" x="287.55" y="0" width="56.47" height="8" fill="#3572A5" data-language="Python"/>
+              <rect class="language-bar" mask="url(#languages-bar-most)" x="344.02" y="0" width="35.13" height="8" fill="#cccccc" data-language="JSON"/>
+              <rect class="language-bar" mask="url(#languages-bar-most)" x="379.15" y="0" width="27.57" height="8" fill="#cccccc" data-language="Markdown"/>
+              <rect class="language-bar" mask="url(#languages-bar-most)" x="406.72" y="0" width="20.23" height="8" fill="#f1e05a" data-language="JavaScript"/>
+              <rect class="language-bar" mask="url(#languages-bar-most)" x="426.95" y="0" width="9.42" height="8" fill="#cccccc" data-language="Open Policy Agent"/>
+              <rect class="language-bar" mask="url(#languages-bar-most)" x="436.37" y="0" width="23.63" height="8" fill="#cccccc" data-language="Other"/>
+            </g>
+          </svg>
+        </g>
+        <g class="language details" data-language="Rust">
+          <g transform="translate(8,97)">
+            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+              <path fill="#dea584" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+            </svg>
+          </g>
+          <text x="32" y="109" font-size="14" fill="#777777">
+            Rust
+          </text>
+          <text x="232" y="108" font-size="11" fill="#666666" text-anchor="end">
+            3.9 MB  29.1%
+          </text>
+        </g>
+        <g class="language details" data-language="YAML">
+          <g transform="translate(8,117)">
+            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+              <path fill="#cccccc" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+            </svg>
+          </g>
+          <text x="32" y="129" font-size="14" fill="#777777">
+            YAML
+          </text>
+          <text x="232" y="128" font-size="11" fill="#666666" text-anchor="end">
+            2.2 MB  16.3%
+          </text>
+        </g>
+        <g class="language details" data-language="JSON">
+          <g transform="translate(8,137)">
+            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+              <path fill="#cccccc" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+            </svg>
+          </g>
+          <text x="32" y="149" font-size="14" fill="#777777">
+            JSON
+          </text>
+          <text x="232" y="148" font-size="11" fill="#666666" text-anchor="end">
+            1.0 MB  7.6%
+          </text>
+        </g>
+        <g class="language details" data-language="JavaScript">
+          <g transform="translate(8,157)">
+            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+              <path fill="#f1e05a" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+            </svg>
+          </g>
+          <text x="32" y="169" font-size="14" fill="#777777">
+            JavaScript
+          </text>
+          <text x="232" y="168" font-size="11" fill="#666666" text-anchor="end">
+            607.4 kB  4.4%
+          </text>
+        </g>
+        <g class="language details" data-language="Other">
+          <g transform="translate(8,177)">
+            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+              <path fill="#cccccc" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+            </svg>
+          </g>
+          <text x="32" y="189" font-size="14" fill="#777777">
+            Other
+          </text>
+          <text x="232" y="188" font-size="11" fill="#666666" text-anchor="end">
+            709.5 kB  5.1%
+          </text>
+        </g>
+        <g class="language details" data-language="TOML">
+          <g transform="translate(248,97)">
+            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+              <path fill="#cccccc" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+            </svg>
+          </g>
+          <text x="272" y="109" font-size="14" fill="#777777">
+            TOML
+          </text>
+          <text x="472" y="108" font-size="11" fill="#666666" text-anchor="end">
+            2.3 MB  17.1%
+          </text>
+        </g>
+        <g class="language details" data-language="Python">
+          <g transform="translate(248,117)">
+            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+              <path fill="#3572A5" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+            </svg>
+          </g>
+          <text x="272" y="129" font-size="14" fill="#777777">
+            Python
+          </text>
+          <text x="472" y="128" font-size="11" fill="#666666" text-anchor="end">
+            1.7 MB  12.3%
+          </text>
+        </g>
+        <g class="language details" data-language="Markdown">
+          <g transform="translate(248,137)">
+            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+              <path fill="#cccccc" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+            </svg>
+          </g>
+          <text x="272" y="149" font-size="14" fill="#777777">
+            Markdown
+          </text>
+          <text x="472" y="148" font-size="11" fill="#666666" text-anchor="end">
+            827.9 kB  6.0%
+          </text>
+        </g>
+        <g class="language details" data-language="Open Policy Agent">
+          <g transform="translate(248,157)">
+            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+              <path fill="#cccccc" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+            </svg>
+          </g>
+          <text x="272" y="169" font-size="14" fill="#777777">
+            Open Policy Agent
+          </text>
+          <text x="472" y="168" font-size="11" fill="#666666" text-anchor="end">
+            282.8 kB  2.0%
+          </text>
+        </g>
+        <text x="240" y="215" font-size="14" fill="#0366d6" text-anchor="middle">
+          Recently used languages
+        </text>
+        <text x="240" y="232" font-size="11" fill="#666666" text-anchor="middle">
+          estimation from 117.6 kB of code in 1263 edited files across 57 commits over last 12 days
+        </text>
+        <g transform="translate(10,246)">
+          <svg class="bar" width="460" height="8" role="img" aria-label="Recently used languages distribution">
+            <title>
+              Recently used languages distribution
+            </title>
+            <mask id="languages-bar-recent">
+              <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
+            </mask>
+            <rect mask="url(#languages-bar-recent)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
+            <g class="languages-recent">
+              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="0.00" y="0" width="238.20" height="8" fill="#3572A5" data-language="Python"/>
+              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="238.20" y="0" width="187.91" height="8" fill="#f1e05a" data-language="JavaScript"/>
+              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="426.11" y="0" width="19.94" height="8" fill="#7d9199" data-language="Open Policy Agent"/>
+              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="446.04" y="0" width="9.55" height="8" fill="#ec915c" data-language="Zig"/>
+              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="455.59" y="0" width="3.70" height="8" fill="#555555" data-language="C"/>
+              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="459.29" y="0" width="0.71" height="8" fill="#384d54" data-language="Dockerfile"/>
+            </g>
+          </svg>
+        </g>
+        <g class="language details" data-language="Python">
+          <g transform="translate(8,264)">
+            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+              <path fill="#3572A5" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+            </svg>
+          </g>
+          <text x="32" y="276" font-size="14" fill="#777777">
+            Python
+          </text>
+          <text x="232" y="275" font-size="11" fill="#666666" text-anchor="end">
+            18.5 kB  51.8%
+          </text>
+        </g>
+        <g class="language details" data-language="Open Policy Agent">
+          <g transform="translate(8,284)">
+            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+              <path fill="#7d9199" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+            </svg>
+          </g>
+          <text x="32" y="296" font-size="14" fill="#777777">
+            Open Policy Agent
+          </text>
+          <text x="232" y="295" font-size="11" fill="#666666" text-anchor="end">
+            1.5 kB  4.3%
+          </text>
+        </g>
+        <g class="language details" data-language="C">
+          <g transform="translate(8,304)">
+            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+              <path fill="#555555" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+            </svg>
+          </g>
+          <text x="32" y="316" font-size="14" fill="#777777">
+            C
+          </text>
+          <text x="232" y="315" font-size="11" fill="#666666" text-anchor="end">
+            294 B  0.8%
+          </text>
+        </g>
+        <g class="language details" data-language="JavaScript">
+          <g transform="translate(248,264)">
+            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+              <path fill="#f1e05a" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+            </svg>
+          </g>
+          <text x="272" y="276" font-size="14" fill="#777777">
+            JavaScript
+          </text>
+          <text x="472" y="275" font-size="11" fill="#666666" text-anchor="end">
+            14.6 kB  40.8%
+          </text>
+        </g>
+        <g class="language details" data-language="Zig">
+          <g transform="translate(248,284)">
+            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+              <path fill="#ec915c" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+            </svg>
+          </g>
+          <text x="272" y="296" font-size="14" fill="#777777">
+            Zig
+          </text>
+          <text x="472" y="295" font-size="11" fill="#666666" text-anchor="end">
+            758 B  2.1%
+          </text>
+        </g>
+        <g class="language details" data-language="Dockerfile">
+          <g transform="translate(248,304)">
+            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+              <path fill="#384d54" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+            </svg>
+          </g>
+          <text x="272" y="316" font-size="14" fill="#777777">
+            Dockerfile
+          </text>
+          <text x="472" y="315" font-size="11" fill="#666666" text-anchor="end">
+            56 B  0.2%
+          </text>
+        </g>
+        <g visibility="hidden" aria-hidden="true">
+          <g class="languages-indepth">
+            <text class="indepth-language" data-language="Rust" data-bytes="4116940">
+              Rust
+            </text>
+            <text class="indepth-language" data-language="TOML" data-bytes="2422270">
+              TOML
+            </text>
+            <text class="indepth-language" data-language="YAML" data-bytes="2301810">
+              YAML
+            </text>
+            <text class="indepth-language" data-language="Python" data-bytes="1736127">
+              Python
+            </text>
+            <text class="indepth-language" data-language="JSON" data-bytes="1079945">
+              JSON
+            </text>
+            <text class="indepth-language" data-language="Markdown" data-bytes="847807">
+              Markdown
+            </text>
+            <text class="indepth-language" data-language="JavaScript" data-bytes="621936">
+              JavaScript
+            </text>
+            <text class="indepth-language" data-language="Open Policy Agent" data-bytes="289638">
+              Open Policy Agent
+            </text>
+            <text class="indepth-language" data-language="Zig" data-bytes="116581">
+              Zig
+            </text>
+            <text class="indepth-language" data-language="Dockerfile" data-bytes="91575">
+              Dockerfile
+            </text>
+            <text class="indepth-language" data-language="WebAssembly Interface Type" data-bytes="85919">
+              WebAssembly Interface Type
+            </text>
+            <text class="indepth-language" data-language="Dart" data-bytes="81571">
+              Dart
+            </text>
+            <text class="indepth-language" data-language="C" data-bytes="70372">
+              C
+            </text>
+            <text class="indepth-language" data-language="HTML" data-bytes="57315">
+              HTML
+            </text>
+            <text class="indepth-language" data-language="Jinja" data-bytes="39888">
+              Jinja
+            </text>
+            <text class="indepth-language" data-language="KDL" data-bytes="19311">
+              KDL
+            </text>
+            <text class="indepth-language" data-language="R" data-bytes="15701">
+              R
+            </text>
+            <text class="indepth-language" data-language="Ignore List" data-bytes="15136">
+              Ignore List
+            </text>
+            <text class="indepth-language" data-language="Java" data-bytes="12698">
+              Java
+            </text>
+            <text class="indepth-language" data-language="JSON with Comments" data-bytes="12187">
+              JSON with Comments
+            </text>
+            <text class="indepth-language" data-language="Awk" data-bytes="12164">
+              Awk
+            </text>
+            <text class="indepth-language" data-language="OASv3-yaml" data-bytes="11767">
+              OASv3-yaml
+            </text>
+            <text class="indepth-language" data-language="C++" data-bytes="9808">
+              C++
+            </text>
+            <text class="indepth-language" data-language="Kotlin" data-bytes="9172">
+              Kotlin
+            </text>
+            <text class="indepth-language" data-language="C#" data-bytes="8283">
+              C#
+            </text>
+            <text class="indepth-language" data-language="Dotenv" data-bytes="7487">
+              Dotenv
+            </text>
+            <text class="indepth-language" data-language="jq" data-bytes="7087">
+              jq
+            </text>
+            <text class="indepth-language" data-language="EditorConfig" data-bytes="6988">
+              EditorConfig
+            </text>
+            <text class="indepth-language" data-language="CSS" data-bytes="6893">
+              CSS
+            </text>
+            <text class="indepth-language" data-language="Pkl" data-bytes="6288">
+              Pkl
+            </text>
+            <text class="indepth-language" data-language="Shell" data-bytes="5663">
+              Shell
+            </text>
+            <text class="indepth-language" data-language="Maven POM" data-bytes="5648">
+              Maven POM
+            </text>
+            <text class="indepth-language" data-language="Unix Assembly" data-bytes="3951">
+              Unix Assembly
+            </text>
+            <text class="indepth-language" data-language="Gradle Kotlin DSL" data-bytes="2132">
+              Gradle Kotlin DSL
+            </text>
+            <text class="indepth-language" data-language="Linker Script" data-bytes="1428">
+              Linker Script
+            </text>
+            <text class="indepth-language" data-language="XML" data-bytes="1260">
+              XML
+            </text>
+            <text class="indepth-language" data-language="Git Attributes" data-bytes="592">
+              Git Attributes
+            </text>
+            <text class="indepth-language" data-language="HAProxy" data-bytes="581">
+              HAProxy
+            </text>
+            <text class="indepth-language" data-language="SVG" data-bytes="409">
+              SVG
+            </text>
+            <text class="indepth-language" data-language="Pip Requirements" data-bytes="212">
+              Pip Requirements
+            </text>
+            <text class="indepth-language" data-language="Git Config" data-bytes="199">
+              Git Config
+            </text>
+            <text class="indepth-language" data-language="Go Template" data-bytes="96">
+              Go Template
+            </text>
+            <text class="indepth-language" data-language="Text" data-bytes="76">
+              Text
+            </text>
+            <text class="indepth-language" data-language="INI" data-bytes="48">
+              INI
+            </text>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+</svg>

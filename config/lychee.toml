@@ -1,0 +1,26 @@
+# Config for the `lychee-check` task, part of the `check` aggregate.
+# lychee makes live network requests, so this is tuned to tolerate transient failures (retries,
+# 429-tolerance, disk cache).
+
+max_retries = 3
+retry_wait_time = 2
+timeout = 20
+
+cache = true
+max_cache_age = "2d"
+
+# Treat GitHub's anonymous throttle (429) as reachable.
+accept = ["200..=299", "429"]
+
+exclude_loopback = true
+exclude_private = true
+
+# URL patterns (regex) to skip, none of which can be reached as written.
+exclude = [
+  # The workflow's push URL is assembled from the job token at run time.
+  '^https://x-access-token',
+  # The profile README links the renders by their published URLs, which resolve only once the metrics workflow has
+  # committed them to main.
+  '^https://raw\.githubusercontent\.com/edge-toolkit/\.github/main/profile/',
+  '^https://raw\.githack\.com/edge-toolkit/\.github/main/profile/',
+]

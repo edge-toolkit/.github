@@ -1,0 +1,335 @@
+{{- $m := ds "m" -}}
+{{- $p := $m.plugins -}}
+{{- $o := $m.user -}}
+{{- $r := $m.computed.repositories -}}
+{{- define "n" }}{{ printf "%d" (conv.ToInt64 .) }}{{ end -}}
+{{- define "pct" }}{{ printf "%.1f%%" (math.Mul (conv.ToFloat64 .) 100) }}{{ end -}}
+{{- define "bytes" -}}
+  {{- $b := conv.ToFloat64 . -}}
+  {{- if ge $b 1073741824.0 }}{{ printf "%.1f GB" (math.Div $b 1073741824.0) -}}
+  {{- else if ge $b 1048576.0 }}{{ printf "%.1f MB" (math.Div $b 1048576.0) -}}
+  {{- else if ge $b 1024.0 }}{{ printf "%.1f kB" (math.Div $b 1024.0) -}}
+{{- else }}{{ printf "%.0f B" $b }}{{ end -}}
+{{- end -}}
+{{- define "langs" -}}
+  <table>
+    <thead>
+      <tr>
+        <th>Language</th>
+        <th class="num">Share</th>
+        <th class="num">Size</th>
+        <th class="num">Count</th>
+        <th class="bar"></th>
+      </tr>
+    </thead>
+    <tbody>
+      {{- range . }}
+        <tr>
+          <td><span class="dot" style="background:{{ .color }}"></span>{{ .name }}</td>
+          <td class="num">{{ template "pct" .value }}</td>
+          <td class="num">{{ template "bytes" .size }}</td>
+          <td class="num">{{ template "n" .count }}</td>
+          <td class="bar">
+            {{- $w := printf "%.1f" (math.Mul (conv.ToFloat64 .value) 100) }}
+            <span style="width:{{ $w }}%;background:{{ .color }}"></span>
+          </td>
+        </tr>
+      {{- end }}
+    </tbody>
+  </table>
+{{- end -}}
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ $o.login | html }} · GitHub metrics</title>
+    <style>
+:root {
+  color-scheme: light dark;
+  --fg: #1f2328; --muted: #59636e; --line: #d1d9e0; --bg: #fff; --bg2: #f6f8fa;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --fg: #e6edf3; --muted: #9198a1; --line: #3d444d; --bg: #0d1117; --bg2: #151b23; }
+}
+body {
+  font: 14px/1.5 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  color: var(--fg); background: var(--bg); max-width: 960px; margin: 2rem auto; padding: 0 1rem;
+}
+header { display: flex; gap: 1rem; align-items: center; }
+header img { width: 72px; height: 72px; border-radius: 15%; }
+h1 { margin: 0; font-size: 1.6rem; }
+h2 { font-size: 1.1rem; border-bottom: 1px solid var(--line); padding-bottom: .3rem; margin-top: 2rem; }
+.muted { color: var(--muted); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: .25rem 1.5rem; }
+.grid div { display: flex; justify-content: space-between; border-bottom: 1px dotted var(--line); }
+.grid b { font-variant-numeric: tabular-nums; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: .2rem .5rem; border-bottom: 1px solid var(--line); }
+th { background: var(--bg2); font-weight: 600; }
+.num { text-align: right; }
+.bar { width: 30%; }
+.bar span { display: block; height: .6rem; border-radius: 3px; }
+.dot {
+  display: inline-block; width: .7rem; height: .7rem; border-radius: 50%; margin-right: .4rem; vertical-align: -1px;
+}
+.people { display: flex; flex-wrap: wrap; gap: 1rem; list-style: none; padding: 0; }
+.people li { display: flex; gap: .5rem; align-items: center; }
+.people img { width: 32px; height: 32px; border-radius: 50%; }
+.rank {
+  font-weight: 700; display: inline-block; width: 1.4rem; text-align: center; border-radius: 3px;
+  background: var(--bg2);
+}
+.rank-S { color: #bf8700; }
+.rank-A { color: #8250df; }
+.rank-B { color: #0969da; }
+.rank-C { color: var(--muted); }
+h3 { font-size: 1rem; margin: 1rem 0 .3rem; }
+.cols { display: flex; gap: 2px; align-items: stretch; height: 6rem; }
+.cols div { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; text-align: center; }
+.cols span { display: block; background: #2da44e; border-radius: 2px 2px 0 0; min-height: 1px; }
+.cols small { color: var(--muted); font-size: .7rem; }
+footer { margin-top: 2rem; font-size: .85rem; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <img src="{{ $o.avatarUrl }}" alt="">
+      <div>
+        <h1>{{ $o.name | html }} <span class="muted">@{{ $o.login | html }}</span></h1>
+        {{- with index $o "description" }}
+          <div class="muted">{{ . | html }}</div>
+        {{- end }}
+      </div>
+    </header>
+    {{- if $r }}
+      <h2>Repositories</h2>
+      <div class="grid">
+        <div><span>Repositories</span><b>{{ template "n" $o.repositories.totalCount }}</b></div>
+        <div><span>Stargazers</span><b>{{ template "n" $r.stargazers }}</b></div>
+        <div><span>Forks</span><b>{{ template "n" $r.forks }}</b></div>
+        <div><span>Watchers</span><b>{{ template "n" $r.watchers }}</b></div>
+        <div><span>Releases</span><b>{{ template "n" $r.releases }}</b></div>
+        <div><span>Deployments</span><b>{{ template "n" $r.deployments }}</b></div>
+        <div><span>Issues</span><b>{{ template "n" $r.issues }}</b></div>
+        <div><span>Pull requests</span><b>{{ template "n" $r.pullRequests }}</b></div>
+        <div><span>Packages</span><b>{{ template "n" $o.packages.totalCount }}</b></div>
+        <div><span>Disk usage</span><b>{{ template "bytes" (math.Mul $o.repositories.totalDiskUsage 1024) }}</b></div>
+      </div>
+      {{- with $m.computed.licenses.used }}
+        <p class="muted">
+          Licenses:
+          {{- $i := 0 }}
+          {{- range $name, $count := . }}
+            {{- if $i }},{{ end }} {{ $name }} ({{ template "n" $count }})
+            {{- $i = 1 }}
+          {{- end -}}
+        </p>
+      {{- end }}
+    {{- end }}
+    {{- $f := $p.repositories }}
+    {{- if and (not (index $f "skipped")) (index $f "featured") }}
+      <h2>Featured repositories</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Repository</th>
+            <th>Language</th>
+            <th>License</th>
+            <th class="num">Stars</th>
+            <th class="num">Forks</th>
+            <th class="num">Open issues</th>
+            <th class="num">Pull requests</th>
+          </tr>
+        </thead>
+        <tbody>
+          {{- range $f.featured }}
+            <tr>
+              <td>
+                <a href="https://github.com/{{ .nameWithOwner }}">{{ .nameWithOwner }}</a>
+                {{- with index . "description" }}
+                  <br>
+                  <span class="muted">{{ . | html }}</span>{{ end }}
+              </td>
+              <td>
+                {{- with index . "language" }}
+                  <span class="dot" style="background:{{ .color }}"></span>{{ .name }}
+                {{- end }}
+              </td>
+              <td>{{ with index . "license" }}{{ .spdxID }}{{ end }}</td>
+              <td class="num">{{ template "n" (index . "stars") }}</td>
+              <td class="num">{{ template "n" (index . "forks") }}</td>
+              <td class="num">{{ template "n" (index . "issues") }}</td>
+              <td class="num">{{ template "n" (index . "pullRequests") }}</td>
+            </tr>
+          {{- end }}
+        </tbody>
+      </table>
+    {{- end }}
+    {{- $pe := $p.people }}
+    {{- if not (index $pe "skipped") }}
+      {{- with index $pe.types "members" }}
+        <h2>Members <span class="muted">({{ template "n" (index $pe.counts "members") }})</span></h2>
+        <ul class="people">
+          {{- range . }}
+            <li>
+              <img src="{{ .avatarUrl }}" alt="">
+              <a href="https://github.com/{{ .login }}">
+                {{- with .name }}{{ . | html }}{{ else }}{{ .login }}{{ end -}}
+              </a>
+            </li>
+          {{- end }}
+        </ul>
+      {{- end }}
+    {{- end }}
+    {{- $l := $p.languages }}
+    {{- $li := index $p "languages.indepth" }}
+    {{- if and $li (not (index $li "skipped")) $li.favorites }}
+      <h2>Most used languages <span class="muted">({{ len $li.analyzed }} repositories analyzed)</span></h2>
+      {{ template "langs" $li.favorites }}
+    {{- else if not $l.skipped }}
+      <h2>Most used languages</h2>
+      {{ template "langs" $l.favorites }}
+    {{- end }}
+    {{- $lr := index $p "languages.recent" }}
+    {{- if and $lr (not (index $lr "skipped")) $lr.favorites }}
+      <h2>
+        Recently used languages <span class="muted">({{ template "n" $lr.commits }} commits,
+        {{ template "n" $lr.files }} files, last {{ template "n" $lr.days }} days)</span>
+      </h2>
+      {{ template "langs" $lr.favorites }}
+      {{- with $lr.repos }}
+        <p class="muted">From: {{ join . ", " }}</p>
+      {{- end }}
+    {{- end }}
+    {{- $ac := $p.activity }}
+    {{- if and (not (index $ac "skipped")) $ac.events }}
+      <h2>Recent activity <span class="muted">(last {{ template "n" $ac.days }} days)</span></h2>
+      {{- $loc := (time.ParseInLocation "2006" $m.config.timezone.name "2000").Location }}
+      <table>
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Event</th>
+            <th>Repository</th>
+          </tr>
+        </thead>
+        <tbody>
+          {{- range $ac.events }}
+            <tr>
+              <td>{{ ((time.Parse time.RFC3339 .date).In $loc).Format "2006-01-02 15:04" }}</td>
+              <td>{{ .type | strings.TrimSuffix "Event" }}</td>
+              <td><a href="https://github.com/{{ .repo }}">{{ .repo }}</a></td>
+            </tr>
+          {{- end }}
+        </tbody>
+      </table>
+    {{- end }}
+    {{- $h := $p.habits }}
+    {{- if and $h (not (index $h "skipped")) }}
+      <h2>Coding habits <span class="muted">(last {{ template "n" $h.days }} days)</span></h2>
+      {{- $dn := coll.Slice "Sun" "Mon" "Tue" "Wed" "Thu" "Fri" "Sat" }}
+      {{- $hmax := 0.0 }}
+      {{- $hbest := 0 }}
+      {{- range $i, $v := $h.charts.hours }}
+        {{- if gt (conv.ToFloat64 $v) $hmax }}
+          {{- $hmax = conv.ToFloat64 $v }}
+          {{- $hbest = $i }}
+        {{- end }}
+      {{- end }}
+      {{- $dmax := 0.0 }}
+      {{- $dbest := 0 }}
+      {{- range $i, $v := $h.charts.days }}
+        {{- if gt (conv.ToFloat64 $v) $dmax }}
+          {{- $dmax = conv.ToFloat64 $v }}
+          {{- $dbest = $i }}
+        {{- end }}
+      {{- end }}
+      <div class="grid">
+        {{- if $h.factsEnabled }}
+          <div><span>Commits per day</span><b>{{ printf "%.1f" (conv.ToFloat64 $h.facts.commitsPerDay) }}</b></div>
+          <div><span>Indentation</span><b>{{ $h.facts.indentStyle }}</b></div>
+        {{- end }}
+        {{- if gt $hmax 0.0 }}
+          <div><span>Busiest hour</span><b>{{ printf "%02d:00" $hbest }}</b></div>
+          <div><span>Busiest day</span><b>{{ index $dn $dbest }}</b></div>
+        {{- end }}
+      </div>
+      {{- if and $h.chartsEnabled (gt $hmax 0.0) }}
+        <h3>Pushes per hour of day</h3>
+        <div class="cols">
+          {{- range $i, $v := $h.charts.hours }}
+            {{- $pct := math.Mul (math.Div (conv.ToFloat64 $v) $hmax) 100 }}
+            <div title="{{ printf "%02d:00" $i }}: {{ template "n" $v }}">
+              <span style="height:{{ printf "%.0f" $pct }}%"></span><small>{{ printf "%02d" $i }}</small>
+            </div>
+          {{- end }}
+        </div>
+        <h3>Pushes per day of week</h3>
+        <div class="cols">
+          {{- range $i, $v := $h.charts.days }}
+            {{- $pct := math.Mul (math.Div (conv.ToFloat64 $v) $dmax) 100 }}
+            <div title="{{ index $dn $i }}: {{ template "n" $v }}">
+              <span style="height:{{ printf "%.0f" $pct }}%"></span><small>{{ index $dn $i }}</small>
+            </div>
+          {{- end }}
+        </div>
+      {{- end }}
+      {{- with $h.linguist }}
+        {{- if and .available .ordered }}
+          <h3>Language activity</h3>
+          <table>
+            <tbody>
+              {{- range .ordered }}
+                <tr>
+                  <td>{{ .name }}</td>
+                  <td class="num">{{ template "pct" .share }}</td>
+                  <td class="bar">
+                    {{- $w := printf "%.1f" (math.Mul (conv.ToFloat64 .share) 100) }}
+                    <span style="width:{{ $w }}%;background:#2da44e"></span>
+                  </td>
+                </tr>
+              {{- end }}
+            </tbody>
+          </table>
+        {{- end }}
+      {{- end }}
+    {{- end }}
+    {{- $sg := $p.stargazers }}
+    {{- if and (not (index $sg "skipped")) $sg.charts.series }}
+      {{- $series := $sg.charts.series }}
+      {{- $last := index $series (math.Sub (len $series) 1) }}
+      {{- $new := 0 }}
+      {{- range $series }}{{ $new = math.Add $new .new }}{{ end }}
+      <h2>Stargazers</h2>
+      <p>{{ template "n" $last.count }} stargazers, {{ template "n" $new }} new in the last {{ len $series }} days.</p>
+    {{- end }}
+    {{- $a := $p.achievements }}
+    {{- if and (not $a.skipped) $a.list }}
+      <h2>Achievements</h2>
+      <table>
+        <tbody>
+          {{- range $a.list }}
+            <tr>
+              <td><span class="rank rank-{{ .rank }}">{{ .rank }}</span></td>
+              <td>{{ .title }}</td>
+              <td class="muted">{{ .description }}</td>
+            </tr>
+          {{- end }}
+        </tbody>
+      </table>
+    {{- end }}
+    {{- with $m.errors }}
+      <h2>Errors</h2>
+      <ul>
+        {{ range . }}
+          <li>{{ with index . "error" }}{{ . | html }}{{ end }}</li>
+        {{ end }}
+      </ul>
+    {{- end }}
+    <footer class="muted">
+      Generated from github-metrics.json by
+      <a href="https://github.com/mjun0812/github-metrics">github-metrics</a> and gomplate.
+    </footer>
+  </body>
+</html>

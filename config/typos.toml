@@ -1,0 +1,3 @@
+# The metrics workflow writes the renders under profile/, whose base64 avatars and hashes spell near-words.
+[files]
+extend-exclude = ["profile/*.html", "profile/*.json", "profile/*.svg"]

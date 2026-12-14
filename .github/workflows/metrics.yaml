@@ -1,0 +1,39 @@
+---
+name: Metrics
+"on":
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: metrics
+
+jobs:
+  metrics:
+    name: Generate metrics
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - uses: jdx/mise-action@v5
+
+      - name: Render metrics
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: mise run render
+
+      - name: Commit metrics
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          git add profile
+          # stats.svg stamps every render with "Last updated <time>";
+          # a run that changed only that line has nothing to commit.
+          git diff --cached --quiet -I 'Last updated ' && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update metrics"
+          git push "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD

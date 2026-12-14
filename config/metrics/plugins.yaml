@@ -1,0 +1,35 @@
+---
+user: edge-toolkit
+output_action: none
+notice_releases: false
+output_dir: profile
+template: classic
+config:
+  timezone: Australia/Perth
+plugins:
+  achievements: true
+  achievements_display: detailed
+  activity: true
+  activity_days: 30
+  activity_limit: 8
+  habits: true
+  habits_charts: false
+  habits_days: 30
+  habits_facts: true
+  habits_from: 300
+  languages: true
+  languages_indepth: true
+  languages_categories: data, markup, programming, prose
+  languages_details: bytes-size, percentage
+  languages_limit: 8
+  languages_other: true
+  languages_recent_categories: programming
+  languages_recent_days: 30
+  languages_sections: most-used, recently-used
+  languages_threshold: 0%
+  people: true
+  people_types: members
+  repositories: true
+  repositories_featured: edge-toolkit/core, edge-toolkit/research, edge-toolkit/docs
+  stargazers: true
+  stargazers_days: 90

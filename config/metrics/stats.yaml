@@ -1,0 +1,11 @@
+---
+user: edge-toolkit
+output_action: none
+notice_releases: false
+filename: profile/stats.svg
+template: classic
+chrome_header: true
+chrome_repositories: true
+chrome_metadata: true
+config:
+  timezone: Australia/Perth

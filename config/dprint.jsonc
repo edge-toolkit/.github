@@ -1,0 +1,19 @@
+{
+  "json": {},
+  // Match the editorconfig line length for markdown, which dprint's markdown plugin otherwise sets to 80.
+  "markdown": {
+    "lineWidth": 120,
+  },
+  "yaml": {},
+  // The metrics workflow writes the renders under profile/; their generator owns the formatting.
+  "excludes": [
+    "profile/*.html",
+    "profile/*.json",
+    "profile/*.svg",
+  ],
+  "plugins": [
+    "https://plugins.dprint.dev/g-plane/pretty_yaml-v0.6.0.wasm",
+    "https://plugins.dprint.dev/json-0.21.3.wasm",
+    "https://plugins.dprint.dev/markdown-0.21.1.wasm",
+  ],
+}

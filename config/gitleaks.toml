@@ -1,0 +1,17 @@
+# Secret-scanning rules for `mise run gitleaks-check`.
+#
+# gitleaks walks the working tree directly and does NOT read .gitignore, so every untracked tree it would
+# otherwise descend into has to be listed here -- keep this allowlist in sync with .gitignore.
+#
+# `useDefault` takes gitleaks' full upstream ruleset. Do not trim it to silence a finding -- fix the finding.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Untracked trees; gitleaks has no .gitignore support of its own."
+paths = [
+  '''(^|/)\.git/''',
+  '''(^|/)\.lycheecache$''',
+  '''(^|/)\.ryl_cache/''',
+  '''\.local\.[^/]+$''',
+]

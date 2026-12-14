@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>edge-toolkit · GitHub metrics</title>
+    <style>
+:root {
+  color-scheme: light dark;
+  --fg: #1f2328; --muted: #59636e; --line: #d1d9e0; --bg: #fff; --bg2: #f6f8fa;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --fg: #e6edf3; --muted: #9198a1; --line: #3d444d; --bg: #0d1117; --bg2: #151b23; }
+}
+body {
+  font: 14px/1.5 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  color: var(--fg); background: var(--bg); max-width: 960px; margin: 2rem auto; padding: 0 1rem;
+}
+header { display: flex; gap: 1rem; align-items: center; }
+header img { width: 72px; height: 72px; border-radius: 15%; }
+h1 { margin: 0; font-size: 1.6rem; }
+h2 { font-size: 1.1rem; border-bottom: 1px solid var(--line); padding-bottom: .3rem; margin-top: 2rem; }
+.muted { color: var(--muted); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: .25rem 1.5rem; }
+.grid div { display: flex; justify-content: space-between; border-bottom: 1px dotted var(--line); }
+.grid b { font-variant-numeric: tabular-nums; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: .2rem .5rem; border-bottom: 1px solid var(--line); }
+th { background: var(--bg2); font-weight: 600; }
+.num { text-align: right; }
+.bar { width: 30%; }
+.bar span { display: block; height: .6rem; border-radius: 3px; }
+.dot {
+  display: inline-block; width: .7rem; height: .7rem; border-radius: 50%; margin-right: .4rem; vertical-align: -1px;
+}
+.people { display: flex; flex-wrap: wrap; gap: 1rem; list-style: none; padding: 0; }
+.people li { display: flex; gap: .5rem; align-items: center; }
+.people img { width: 32px; height: 32px; border-radius: 50%; }
+.rank {
+  font-weight: 700; display: inline-block; width: 1.4rem; text-align: center; border-radius: 3px;
+  background: var(--bg2);
+}
+.rank-S { color: #bf8700; }
+.rank-A { color: #8250df; }
+.rank-B { color: #0969da; }
+.rank-C { color: var(--muted); }
+h3 { font-size: 1rem; margin: 1rem 0 .3rem; }
+.cols { display: flex; gap: 2px; align-items: stretch; height: 6rem; }
+.cols div { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; text-align: center; }
+.cols span { display: block; background: #2da44e; border-radius: 2px 2px 0 0; min-height: 1px; }
+.cols small { color: var(--muted); font-size: .7rem; }
+footer { margin-top: 2rem; font-size: .85rem; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <img src="https://avatars.githubusercontent.com/u/270561236?v=4" alt="">
+      <div>
+        <h1>edge-toolkit <span class="muted">@edge-toolkit</span></h1>
+      </div>
+    </header>
+      <h2>Repositories</h2>
+      <div class="grid">
+        <div><span>Repositories</span><b>4</b></div>
+        <div><span>Stargazers</span><b>8</b></div>
+        <div><span>Forks</span><b>3</b></div>
+        <div><span>Watchers</span><b>0</b></div>
+        <div><span>Releases</span><b>10</b></div>
+        <div><span>Deployments</span><b>79</b></div>
+        <div><span>Issues</span><b>0</b></div>
+        <div><span>Pull requests</span><b>242</b></div>
+        <div><span>Packages</span><b>0</b></div>
+        <div><span>Disk usage</span><b>17.4 MB</b></div>
+      </div>
+        <p class="muted">
+          Licenses: Apache-2.0 (1)</p>
+      <h2>Featured repositories</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Repository</th>
+            <th>Language</th>
+            <th>License</th>
+            <th class="num">Stars</th>
+            <th class="num">Forks</th>
+            <th class="num">Open issues</th>
+            <th class="num">Pull requests</th>
+          </tr>
+        </thead>
+        <tbody>
+            <tr>
+              <td>
+                <a href="https://github.com/edge-toolkit/core">edge-toolkit/core</a>
+                  <br>
+                  <span class="muted">edge platform supporting ML R&amp;D</span>
+              </td>
+              <td>
+                  <span class="dot" style="background:#dea584"></span>Rust
+              </td>
+              <td>Apache-2.0</td>
+              <td class="num">6</td>
+              <td class="num">3</td>
+              <td class="num">0</td>
+              <td class="num">224</td>
+            </tr>
+            <tr>
+              <td>
+                <a href="https://github.com/edge-toolkit/research">edge-toolkit/research</a>
+              </td>
+              <td>
+                  <span class="dot" style="background:#3572A5"></span>Python
+              </td>
+              <td></td>
+              <td class="num">1</td>
+              <td class="num">0</td>
+              <td class="num">0</td>
+              <td class="num">9</td>
+            </tr>
+            <tr>
+              <td>
+                <a href="https://github.com/edge-toolkit/docs">edge-toolkit/docs</a>
+              </td>
+              <td>
+                  <span class="dot" style="background:#89e051"></span>Shell
+              </td>
+              <td></td>
+              <td class="num">1</td>
+              <td class="num">0</td>
+              <td class="num">0</td>
+              <td class="num">9</td>
+            </tr>
+        </tbody>
+      </table>
+        <h2>Members <span class="muted">(5)</span></h2>
+        <ul class="people">
+            <li>
+              <img src="https://avatars.githubusercontent.com/u/15092?s=28&u=7f743c3c4752785fe699656ae971ef897ff78c11&v=4" alt="">
+              <a href="https://github.com/jayvdb">John Vandenberg</a>
+            </li>
+            <li>
+              <img src="https://avatars.githubusercontent.com/u/1845178?s=28&v=4" alt="">
+              <a href="https://github.com/michaeljfazio">Michael Fazio</a>
+            </li>
+            <li>
+              <img src="https://avatars.githubusercontent.com/u/24929040?s=28&u=0615609a63353deac6bf89cd3419dee23fc47743&v=4" alt="">
+              <a href="https://github.com/Zoybean">Zoey Hewll</a>
+            </li>
+            <li>
+              <img src="https://avatars.githubusercontent.com/u/47853540?s=28&v=4" alt="">
+              <a href="https://github.com/pierre-tenedero">Pierre Tenedero</a>
+            </li>
+            <li>
+              <img src="https://avatars.githubusercontent.com/u/90488726?s=28&u=79b3f6a9ef597eff66daf35e9bcea2ec8ed5434b&v=4" alt="">
+              <a href="https://github.com/jamesbychance">jamesbychance</a>
+            </li>
+        </ul>
+      <h2>Most used languages <span class="muted">(3 repositories analyzed)</span></h2>
+      <table>
+    <thead>
+      <tr>
+        <th>Language</th>
+        <th class="num">Share</th>
+        <th class="num">Size</th>
+        <th class="num">Count</th>
+        <th class="bar"></th>
+      </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td><span class="dot" style="background:#dea584"></span>Rust</td>
+          <td class="num">29.1%</td>
+          <td class="num">3.9 MB</td>
+          <td class="num">0</td>
+          <td class="bar">
+            <span style="width:29.1%;background:#dea584"></span>
+          </td>
+        </tr>
+        <tr>
+          <td><span class="dot" style="background:"></span>TOML</td>
+          <td class="num">17.1%</td>
+          <td class="num">2.3 MB</td>
+          <td class="num">0</td>
+          <td class="bar">
+            <span style="width:17.1%;background:"></span>
+          </td>
+        </tr>
+        <tr>
+          <td><span class="dot" style="background:"></span>YAML</td>
+          <td class="num">16.3%</td>
+          <td class="num">2.2 MB</td>
+          <td class="num">0</td>
+          <td class="bar">
+            <span style="width:16.3%;background:"></span>
+          </td>
+        </tr>
+        <tr>
+          <td><span class="dot" style="background:#3572A5"></span>Python</td>
+          <td class="num">12.3%</td>
+          <td class="num">1.7 MB</td>
+          <td class="num">0</td>
+          <td class="bar">
+            <span style="width:12.3%;background:#3572A5"></span>
+          </td>
+        </tr>
+        <tr>
+          <td><span class="dot" style="background:"></span>JSON</td>
+          <td class="num">7.6%</td>
+          <td class="num">1.0 MB</td>
+          <td class="num">0</td>
+          <td class="bar">
+            <span style="width:7.6%;background:"></span>
+          </td>
+        </tr>
+        <tr>
+          <td><span class="dot" style="background:"></span>Markdown</td>
+          <td class="num">6.0%</td>
+          <td class="num">827.9 kB</td>
+          <td class="num">0</td>
+          <td class="bar">
+            <span style="width:6.0%;background:"></span>
+          </td>
+        </tr>
+        <tr>
+          <td><span class="dot" style="background:#f1e05a"></span>JavaScript</td>
+          <td class="num">4.4%</td>
+          <td class="num">607.4 kB</td>
+          <td class="num">0</td>
+          <td class="bar">
+            <span style="width:4.4%;background:#f1e05a"></span>
+          </td>
+        </tr>
+        <tr>
+          <td><span class="dot" style="background:"></span>Open Policy Agent</td>
+          <td class="num">2.0%</td>
+          <td class="num">282.8 kB</td>
+          <td class="num">0</td>
+          <td class="bar">
+            <span style="width:2.0%;background:"></span>
+          </td>
+        </tr>
+    </tbody>
+  </table>
+      <h2>
+        Recently used languages <span class="muted">(57 commits,
+        1263 files, last 30 days)</span>
+      </h2>
+      <table>
+    <thead>
+      <tr>
+        <th>Language</th>
+        <th class="num">Share</th>
+        <th class="num">Size</th>
+        <th class="num">Count</th>
+        <th class="bar"></th>
+      </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td><span class="dot" style="background:#3572A5"></span>Python</td>
+          <td class="num">51.8%</td>
+          <td class="num">18.5 kB</td>
+          <td class="num">106</td>
+          <td class="bar">
+            <span style="width:51.8%;background:#3572A5"></span>
+          </td>
+        </tr>
+        <tr>
+          <td><span class="dot" style="background:#f1e05a"></span>JavaScript</td>
+          <td class="num">40.8%</td>
+          <td class="num">14.6 kB</td>
+          <td class="num">73</td>
+          <td class="bar">
+            <span style="width:40.8%;background:#f1e05a"></span>
+          </td>
+        </tr>
+        <tr>
+          <td><span class="dot" style="background:#7d9199"></span>Open Policy Agent</td>
+          <td class="num">4.3%</td>
+          <td class="num">1.5 kB</td>
+          <td class="num">39</td>
+          <td class="bar">
+            <span style="width:4.3%;background:#7d9199"></span>
+          </td>
+        </tr>
+        <tr>
+          <td><span class="dot" style="background:#ec915c"></span>Zig</td>
+          <td class="num">2.1%</td>
+          <td class="num">758 B</td>
+          <td class="num">6</td>
+          <td class="bar">
+            <span style="width:2.1%;background:#ec915c"></span>
+          </td>
+        </tr>
+        <tr>
+          <td><span class="dot" style="background:#555555"></span>C</td>
+          <td class="num">0.8%</td>
+          <td class="num">294 B</td>
+          <td class="num">4</td>
+          <td class="bar">
+            <span style="width:0.8%;background:#555555"></span>
+          </td>
+        </tr>
+        <tr>
+          <td><span class="dot" style="background:#384d54"></span>Dockerfile</td>
+          <td class="num">0.2%</td>
+          <td class="num">56 B</td>
+          <td class="num">10</td>
+          <td class="bar">
+            <span style="width:0.2%;background:#384d54"></span>
+          </td>
+        </tr>
+    </tbody>
+  </table>
+        <p class="muted">From: edge-toolkit/research, edge-toolkit/core</p>
+      <h2>Recent activity <span class="muted">(last 30 days)</span></h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Event</th>
+            <th>Repository</th>
+          </tr>
+        </thead>
+        <tbody>
+            <tr>
+              <td>2026-12-11 11:22</td>
+              <td>Delete</td>
+              <td><a href="https://github.com/edge-toolkit/research">edge-toolkit/research</a></td>
+            </tr>
+            <tr>
+              <td>2026-12-11 11:22</td>
+              <td>Push</td>
+              <td><a href="https://github.com/edge-toolkit/research">edge-toolkit/research</a></td>
+            </tr>
+            <tr>
+              <td>2026-12-11 11:22</td>
+              <td>PullRequest</td>
+              <td><a href="https://github.com/edge-toolkit/research">edge-toolkit/research</a></td>
+            </tr>
+            <tr>
+              <td>2026-12-11 11:21</td>
+              <td>Push</td>
+              <td><a href="https://github.com/edge-toolkit/research">edge-toolkit/research</a></td>
+            </tr>
+            <tr>
+              <td>2026-12-11 11:21</td>
+              <td>PullRequest</td>
+              <td><a href="https://github.com/edge-toolkit/research">edge-toolkit/research</a></td>
+            </tr>
+            <tr>
+              <td>2026-12-11 11:12</td>
+              <td>PullRequestReview</td>
+              <td><a href="https://github.com/edge-toolkit/research">edge-toolkit/research</a></td>
+            </tr>
+            <tr>
+              <td>2026-12-11 11:10</td>
+              <td>PullRequestReview</td>
+              <td><a href="https://github.com/edge-toolkit/research">edge-toolkit/research</a></td>
+            </tr>
+            <tr>
+              <td>2026-12-11 10:37</td>
+              <td>PullRequestReview</td>
+              <td><a href="https://github.com/edge-toolkit/research">edge-toolkit/research</a></td>
+            </tr>
+            <tr>
+              <td>2026-12-11 10:35</td>
+              <td>Push</td>
+              <td><a href="https://github.com/edge-toolkit/research">edge-toolkit/research</a></td>
+            </tr>
+            <tr>
+              <td>2026-12-11 10:26</td>
+              <td>PullRequestReview</td>
+              <td><a href="https://github.com/edge-toolkit/research">edge-toolkit/research</a></td>
+            </tr>
+            <tr>
+              <td>2026-12-11 10:26</td>
+              <td>PullRequestReviewComment</td>
+              <td><a href="https://github.com/edge-toolkit/research">edge-toolkit/research</a></td>
+            </tr>
+            <tr>
+              <td>2026-12-11 10:23</td>
+              <td>PullRequestReview</td>
+              <td><a href="https://github.com/edge-toolkit/research">edge-toolkit/research</a></td>
+            </tr>
+            <tr>
+              <td>2026-12-11 07:49</td>
+              <td>Push</td>
+              <td><a href="https://github.com/edge-toolkit/research">edge-toolkit/research</a></td>
+            </tr>
+            <tr>
+              <td>2026-12-11 07:40</td>
+              <td>IssueComment</td>
+              <td><a href="https://github.com/edge-toolkit/research">edge-toolkit/research</a></td>
+            </tr>
+            <tr>
+              <td>2026-12-11 07:38</td>
+              <td>IssueComment</td>
+              <td><a href="https://github.com/edge-toolkit/research">edge-toolkit/research</a></td>
+            </tr>
+            <tr>
+              <td>2026-12-11 07:38</td>
+              <td>IssueComment</td>
+              <td><a href="https://github.com/edge-toolkit/research">edge-toolkit/research</a></td>
+            </tr>
+            <tr>
+              <td>2026-12-11 07:38</td>
+              <td>PullRequest</td>
+              <td><a href="https://github.com/edge-toolkit/research">edge-toolkit/research</a></td>
+            </tr>
+            <tr>
+              <td>2026-12-11 07:37</td>
+              <td>Create</td>
+              <td><a href="https://github.com/edge-toolkit/research">edge-toolkit/research</a></td>
+            </tr>
+            <tr>
+              <td>2026-12-10 13:22</td>
+              <td>PullRequestReview</td>
+              <td><a href="https://github.com/edge-toolkit/core">edge-toolkit/core</a></td>
+            </tr>
+            <tr>
+              <td>2026-12-10 13:22</td>
+              <td>PullRequestReviewComment</td>
+              <td><a href="https://github.com/edge-toolkit/core">edge-toolkit/core</a></td>
+            </tr>
+        </tbody>
+      </table>
+      <h2>Coding habits <span class="muted">(last 30 days)</span></h2>
+      <div class="grid">
+          <div><span>Commits per day</span><b>1.7</b></div>
+          <div><span>Indentation</span><b>spaces</b></div>
+          <div><span>Busiest hour</span><b>09:00</b></div>
+          <div><span>Busiest day</span><b>Wed</b></div>
+      </div>
+      <h2>Stargazers</h2>
+      <p>8 stargazers, 3 new in the last 90 days.</p>
+      <h2>Achievements</h2>
+      <table>
+        <tbody>
+            <tr>
+              <td><span class="rank rank-B">B</span></td>
+              <td>Polyglots</td>
+              <td class="muted">Has used 10 programming languages across owned repositories</td>
+            </tr>
+            <tr>
+              <td><span class="rank rank-C">C</span></td>
+              <td>Developers</td>
+              <td class="muted">Published 4 public repositories</td>
+            </tr>
+            <tr>
+              <td><span class="rank rank-C">C</span></td>
+              <td>Inspirers</td>
+              <td class="muted">Most forked repository has 3 forks</td>
+            </tr>
+            <tr>
+              <td><span class="rank rank-C">C</span></td>
+              <td>Maintainers</td>
+              <td class="muted">Most popular repository has 6 stars</td>
+            </tr>
+            <tr>
+              <td><span class="rank rank-C">C</span></td>
+              <td>Organization</td>
+              <td class="muted">Has 5 members</td>
+            </tr>
+        </tbody>
+      </table>
+    <footer class="muted">
+      Generated from github-metrics.json by
+      <a href="https://github.com/mjun0812/github-metrics">github-metrics</a> and gomplate.
+    </footer>
+  </body>
+</html>

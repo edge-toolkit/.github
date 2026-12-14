@@ -1,0 +1,164 @@
+[tools]
+"aqua:gitleaks/gitleaks" = "latest"
+"aqua:koalaman/shellcheck" = "latest"
+"aqua:rhysd/actionlint" = "latest"
+action-validator = "latest"
+dprint = "latest"
+editorconfig-checker = "latest"
+gh = "latest"
+"github:owenlamont/ryl" = "latest"
+# The fork commit carrying the stargazers days fix; [env] below fetches the module from the fork.
+"go:github.com/mjun0812/github-metrics/cmd/metrics-cli" = "c2511aa8b8ee0865b23bf085b12bbd4f7834dcc9"
+"pipx:djlint" = "latest"
+go = "latest"
+gomplate = "latest"
+taplo = "latest"
+typos = "latest"
+uv = "latest"
+zizmor = "latest"
+
+# lychee takes its musl build on Linux, as the gnu one needs a newer glibc than older hosts carry.
+[tools."github:lycheeverse/lychee"]
+asset_pattern = "{{ vars.musl_pattern }}"
+version = "latest"
+
+# The Markdown linter behind rumdl-check; musl on Linux for the same reason as lychee.
+[tools."github:rvben/rumdl"]
+asset_pattern = "{{ vars.musl_pattern }}"
+version = "latest"
+
+# github-metrics is taken from the jayvdb fork until its stargazers days fix is merged upstream:
+# GOPRIVATE makes go fetch the module with git rather than the module proxy,
+# and the git url rewrite points that fetch at the fork.
+[env]
+GIT_CONFIG_COUNT = "1"
+GIT_CONFIG_KEY_0 = "url.https://github.com/jayvdb/github-metrics.insteadOf"
+GIT_CONFIG_VALUE_0 = "https://github.com/mjun0812/github-metrics"
+GOPRIVATE = "github.com/mjun0812/github-metrics"
+
+[vars]
+musl_pattern = '{% raw %}*-{{ x86_64_arch }}-*{{ os(linux="musl.t", macos="darwin.t", windows="msvc.z") }}*{% endraw %}'
+tmpl_files = "git ls-files -z --cached --others --exclude-standard '*.tmpl'"
+toml_files = "git ls-files -z --cached --others --exclude-standard '*.toml'"
+
+[tasks]
+ec = "editorconfig-checker"
+editorconfig-check = "editorconfig-checker"
+
+[tasks.html]
+description = "Render profile/github-metrics.html from profile/github-metrics.json: mise run html [-- json] [-- out]"
+run = '''
+#!/usr/bin/env bash
+set -euo pipefail
+gomplate -d "m=${1:-profile/github-metrics.json}" -f github-metrics.html.tmpl -o "${2:-profile/github-metrics.html}"
+'''
+
+[tasks.render]
+description = "Render the metrics in config/metrics/ into profile/"
+depends_post = ["html"]
+run = '''
+#!/usr/bin/env bash
+set -euo pipefail
+export GITHUB_TOKEN="${GITHUB_TOKEN:-$(gh auth token)}"
+for c in config/metrics/*.yaml; do
+  metrics-cli --no-env --config "$c"
+done
+'''
+
+[tasks.dprint-check]
+run = "dprint check"
+
+[tasks.dprint-fmt]
+run = "dprint fmt"
+
+[tasks.djlint-check]
+description = "Lint and format-check the Go HTML templates (djLint)"
+run = [
+  "{{ vars.tmpl_files }} | xargs -0 djlint --configuration config/djlint.toml --lint",
+  "{{ vars.tmpl_files }} | xargs -0 djlint --configuration config/djlint.toml --check",
+]
+
+[tasks.djlint-fmt]
+description = "Reformat the Go HTML templates (djLint)"
+run = "{{ vars.tmpl_files }} | xargs -0 djlint --configuration config/djlint.toml --reformat"
+
+[tasks.taplo-fmt]
+alias = "toml-fmt"
+run = "{{ vars.toml_files }} | xargs -0 taplo format"
+
+[tasks.taplo-fmt-check]
+alias = "toml-fmt-check"
+run = "{{ vars.toml_files }} | xargs -0 taplo format --check"
+
+[tasks.taplo-check]
+alias = "toml-check"
+run = "{{ vars.toml_files }} | xargs -0 taplo lint"
+
+[tasks.action-validator-check]
+description = "Validate GitHub Actions workflow YAML"
+run = "action-validator .github/workflows/*.yaml"
+
+[tasks.actionlint-check]
+description = "Lint GitHub Actions workflows (actionlint), including shellcheck over each `run:` script"
+run = "actionlint .github/workflows/*.yaml"
+
+[tasks.zizmor-check]
+description = "Audit GitHub Actions workflows for security issues (zizmor)"
+run = "zizmor --offline --no-progress -c config/zizmor.yaml .github/workflows"
+
+[tasks.gitleaks-check]
+alias = "gitleaks"
+description = "Scan the working tree for committed secrets with gitleaks"
+run = "gitleaks dir . --config config/gitleaks.toml --no-banner --ignore-gitleaks-allow"
+
+[tasks.rumdl-check]
+description = "Lint every tracked Markdown file (rumdl)"
+run = "rumdl check --config config/rumdl.toml ."
+
+[tasks.rumdl-fix]
+description = "Apply rumdl's fixes to every tracked Markdown file"
+run = "rumdl check --fix --config config/rumdl.toml ."
+
+[tasks.ryl-check]
+description = "Lint YAML with ryl (a yamllint-compatible Rust linter)"
+run = "ryl check -c config/ryl.toml ."
+
+[tasks.typos-check]
+alias = "typos"
+run = "typos --config config/typos.toml"
+
+[tasks.typos-fix]
+description = "Auto-correct typos detected by the typos linter"
+run = "typos --config config/typos.toml --write-changes"
+
+[tasks.lychee-check]
+alias = "link-check"
+description = "Check that URLs in prose and config files are reachable (network)"
+run = "lychee --config config/lychee.toml --no-progress '**/*.md' '.github/workflows/*.yaml' mise.toml '*.tmpl'"
+
+[tasks.check]
+depends = [
+  "action-validator-check",
+  "actionlint-check",
+  "djlint-check",
+  "dprint-check",
+  "editorconfig-check",
+  "gitleaks-check",
+  "lychee-check",
+  "rumdl-check",
+  "ryl-check",
+  "taplo-check",
+  "taplo-fmt-check",
+  "typos-check",
+  "zizmor-check",
+]
+description = "Run every check"
+
+[tasks.fmt]
+depends = ["djlint-fmt", "dprint-fmt", "taplo-fmt"]
+description = "Run every formatter"
+
+[tasks.fix]
+depends = ["rumdl-fix", "typos-fix"]
+depends_post = ["fmt"]
+description = "Apply every lint-fix pass, then every formatter (fmt)"
