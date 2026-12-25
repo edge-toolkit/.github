@@ -7,8 +7,8 @@ dprint = "latest"
 editorconfig-checker = "latest"
 gh = "latest"
 "github:owenlamont/ryl" = "latest"
-# The fork commit carrying the stargazers days fix; [env] below fetches the module from the fork.
-"go:github.com/mjun0812/github-metrics/cmd/metrics-cli" = "c2511aa8b8ee0865b23bf085b12bbd4f7834dcc9"
+# The release's prebuilt metrics-cli: Go cannot install the v6 tags from source, as go.mod has no /v6 module path.
+"github:mjun0812/github-metrics" = "6.2.0"
 "pipx:djlint" = "latest"
 go = "latest"
 gomplate = "latest"
@@ -27,15 +27,6 @@ version = "latest"
 asset_pattern = "{{ vars.musl_pattern }}"
 version = "latest"
 
-# github-metrics is taken from the jayvdb fork until its stargazers days fix is merged upstream:
-# GOPRIVATE makes go fetch the module with git rather than the module proxy,
-# and the git url rewrite points that fetch at the fork.
-[env]
-GIT_CONFIG_COUNT = "1"
-GIT_CONFIG_KEY_0 = "url.https://github.com/jayvdb/github-metrics.insteadOf"
-GIT_CONFIG_VALUE_0 = "https://github.com/mjun0812/github-metrics"
-GOPRIVATE = "github.com/mjun0812/github-metrics"
-
 [vars]
 musl_pattern = '{% raw %}*-{{ x86_64_arch }}-*{{ os(linux="musl.t", macos="darwin.t", windows="msvc.z") }}*{% endraw %}'
 tmpl_files = "git ls-files -z --cached --others --exclude-standard '*.tmpl'"
@@ -46,11 +37,11 @@ ec = "editorconfig-checker"
 editorconfig-check = "editorconfig-checker"
 
 [tasks.html]
-description = "Render profile/github-metrics.html from profile/github-metrics.json: mise run html [-- json] [-- out]"
+description = "Render profile/github-metrics.html from profile/github-metrics.yaml: mise run html [-- yaml] [-- out]"
 run = '''
 #!/usr/bin/env bash
 set -euo pipefail
-gomplate -d "m=${1:-profile/github-metrics.json}" -f github-metrics.html.tmpl -o "${2:-profile/github-metrics.html}"
+gomplate -d "m=${1:-profile/github-metrics.yaml}" -f github-metrics.html.tmpl -o "${2:-profile/github-metrics.html}"
 '''
 
 [tasks.render]
@@ -60,9 +51,20 @@ run = '''
 #!/usr/bin/env bash
 set -euo pipefail
 export GITHUB_TOKEN="${GITHUB_TOKEN:-$(gh auth token)}"
+# The profile README's config runs first, so that if a run exhausts the token's API rate limit, a later config takes
+# the hit. A failed config doesn't stop the others; the task fails once they have all run.
+configs=(config/metrics/plugins.yaml)
 for c in config/metrics/*.yaml; do
-  metrics-cli --no-env --config "$c"
+  [[ $c == "${configs[0]}" ]] || configs+=("$c")
 done
+failed=0
+for c in "${configs[@]}"; do
+  metrics-cli --no-env --config "$c" || {
+    echo "render: $c failed" >&2
+    failed=1
+  }
+done
+exit "$failed"
 '''
 
 [tasks.dprint-check]

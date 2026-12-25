@@ -11,6 +11,47 @@
   {{- else if ge $b 1024.0 }}{{ printf "%.1f kB" (math.Div $b 1024.0) -}}
 {{- else }}{{ printf "%.0f B" $b }}{{ end -}}
 {{- end -}}
+{{- /* event describes one activity event, linking the pull request or issue it acted on. */ -}}
+{{- define "event" -}}
+  {{- $repo := index . "repo" }}
+  {{- $type := index . "type" }}
+  {{- $action := conv.Default "" (index . "action") }}
+  {{- $number := conv.ToInt64 (conv.Default 0 (index . "number")) }}
+  {{- $text := $type | strings.TrimSuffix "Event" }}
+  {{- $label := "" }}
+  {{- if eq $type "PullRequestEvent" }}
+    {{- if $action }}{{ $text = printf "%s pull request" (strings.Title $action) }}{{ end }}
+  {{- else if eq $type "PullRequestReviewEvent" }}
+    {{- $text = "Reviewed pull request" }}
+    {{- with index . "review" }}{{ $text = printf "%s (%s)" $text (. | strings.ReplaceAll "_" " ") }}{{ end }}
+  {{- else if eq $type "PullRequestReviewCommentEvent" }}
+    {{- $text = "Commented on pull request" }}
+  {{- else if and (eq $type "IssueCommentEvent") (gt $number 0) }}
+    {{- $text = "Commented on" }}
+  {{- else if eq $type "IssuesEvent" }}
+    {{- if $action }}{{ $text = printf "%s issue" (strings.Title $action) }}{{ end }}
+  {{- else if eq $type "PushEvent" }}
+    {{- with index . "branch" }}
+      {{- $text = "Pushed to" }}
+      {{- $label = . }}
+    {{- end }}
+  {{- else if or (eq $type "CreateEvent") (eq $type "DeleteEvent") }}
+    {{- with index . "ref" }}
+      {{- $verb := "Created" }}
+      {{- if eq $type "DeleteEvent" }}{{ $verb = "Deleted" }}{{ end }}
+      {{- $text = printf "%s %s" $verb (index . "type") }}
+      {{- $label = index . "name" }}
+    {{- end }}
+  {{- end }}
+  {{- $text }}
+  {{- if gt $number 0 }}
+    {{- $kind := "pull" }}
+    {{- if or (eq $type "IssuesEvent") (eq $type "IssueCommentEvent") }}{{ $kind = "issues" }}{{ end }}
+    {{- $title := strings.Trim " " (printf "#%d %s" $number (conv.Default "" (index . "title"))) }}
+    {{- " " }}<a href="https://github.com/{{ $repo }}/{{ $kind }}/{{ $number }}">{{ $title | html }}</a>
+  {{- else if $label }} {{ $label | html }}
+  {{- end }}
+{{- end -}}
 {{- define "langs" -}}
   <table>
     <thead>
@@ -169,7 +210,7 @@ footer { margin-top: 2rem; font-size: .85rem; }
     {{- $pe := $p.people }}
     {{- if not (index $pe "skipped") }}
       {{- with index $pe.types "members" }}
-        <h2>Members <span class="muted">({{ template "n" (index $pe.counts "members") }})</span></h2>
+        <h2>Members <span class="muted">({{ template "n" (index $pe "counts" "members") }})</span></h2>
         <ul class="people">
           {{- range . }}
             <li>
@@ -184,10 +225,10 @@ footer { margin-top: 2rem; font-size: .85rem; }
     {{- end }}
     {{- $l := $p.languages }}
     {{- $li := index $p "languages.indepth" }}
-    {{- if and $li (not (index $li "skipped")) $li.favorites }}
+    {{- if and $li (not (index $li "skipped")) (index $li "favorites") }}
       <h2>Most used languages <span class="muted">({{ len $li.analyzed }} repositories analyzed)</span></h2>
       {{ template "langs" $li.favorites }}
-    {{- else if not $l.skipped }}
+    {{- else if not (index $l "skipped") }}
       <h2>Most used languages</h2>
       {{ template "langs" $l.favorites }}
     {{- end }}
@@ -204,8 +245,15 @@ footer { margin-top: 2rem; font-size: .85rem; }
     {{- end }}
     {{- $ac := $p.activity }}
     {{- if and (not (index $ac "skipped")) $ac.events }}
-      <h2>Recent activity <span class="muted">(last {{ template "n" $ac.days }} days)</span></h2>
       {{- $loc := (time.ParseInLocation "2006" $m.config.timezone.name "2000").Location }}
+      {{- $oldest := index $ac.events (math.Sub (len $ac.events) 1) }}
+      <h2>
+        Recent activity
+        <span class="muted">
+          ({{ template "n" (len $ac.events) }} events since
+          {{ ((time.Parse time.RFC3339 $oldest.date).In $loc).Format "2006-01-02" }})
+        </span>
+      </h2>
       <table>
         <thead>
           <tr>
@@ -218,7 +266,7 @@ footer { margin-top: 2rem; font-size: .85rem; }
           {{- range $ac.events }}
             <tr>
               <td>{{ ((time.Parse time.RFC3339 .date).In $loc).Format "2006-01-02 15:04" }}</td>
-              <td>{{ .type | strings.TrimSuffix "Event" }}</td>
+              <td>{{ template "event" . }}</td>
               <td><a href="https://github.com/{{ .repo }}">{{ .repo }}</a></td>
             </tr>
           {{- end }}
@@ -300,12 +348,12 @@ footer { margin-top: 2rem; font-size: .85rem; }
       {{- $series := $sg.charts.series }}
       {{- $last := index $series (math.Sub (len $series) 1) }}
       {{- $new := 0 }}
-      {{- range $series }}{{ $new = math.Add $new .new }}{{ end }}
+      {{- range $series }}{{ $new = math.Add $new (conv.Default 0 (index . "new")) }}{{ end }}
       <h2>Stargazers</h2>
       <p>{{ template "n" $last.count }} stargazers, {{ template "n" $new }} new in the last {{ len $series }} days.</p>
     {{- end }}
     {{- $a := $p.achievements }}
-    {{- if and (not $a.skipped) $a.list }}
+    {{- if and (not (index $a "skipped")) $a.list }}
       <h2>Achievements</h2>
       <table>
         <tbody>
@@ -328,7 +376,7 @@ footer { margin-top: 2rem; font-size: .85rem; }
       </ul>
     {{- end }}
     <footer class="muted">
-      Generated from github-metrics.json by
+      Generated from github-metrics.yaml by
       <a href="https://github.com/mjun0812/github-metrics">github-metrics</a> and gomplate.
     </footer>
   </body>

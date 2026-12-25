@@ -15,6 +15,9 @@ accept = ["200..=299", "429"]
 exclude_loopback = true
 exclude_private = true
 
+# profile/TEMPLATE.md is github-metrics' markdown template, whose links lychee checks in profile/README.md.
+exclude_path = ['(^|/)profile/TEMPLATE\.md$']
+
 # URL patterns (regex) to skip, none of which can be reached as written.
 exclude = [
   # The workflow's push URL is assembled from the job token at run time.
@@ -23,4 +26,12 @@ exclude = [
   # committed them to main.
   '^https://raw\.githubusercontent\.com/edge-toolkit/\.github/main/profile/',
   '^https://raw\.githack\.com/edge-toolkit/\.github/main/profile/',
+  # So do the licence files, which profile/README.md links by their URLs on main.
+  '^https://github\.com/edge-toolkit/\.github/blob/main/LICENSE-',
+  # profile/README.md links each featured repository's stargazers, a page GitHub answers with 404 unless
+  # the visitor is signed in.
+  '^https://github\.com/[^/]+/[^/]+/stargazers$',
+  # The Open Hub project page, which only an interactive browser can open: Cloudflare answers every other client
+  # with a bot challenge (`cf-mitigated: challenge`), as in edge-toolkit/core's config/lychee.toml.
+  '^https://openhub\.net/p/edge-toolkit$',
 ]

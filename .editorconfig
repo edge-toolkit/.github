@@ -12,9 +12,16 @@ trim_trailing_whitespace = true
 [*.md]
 indent_size = unset
 
-# The metrics workflow writes these renders, and owns every byte of them: an SVG or the JSON is one long line, and
-# neither ends with a newline.
-[profile/*.{html,json,svg}]
+# License files use the canonical upstream formatting (centred headers, odd indent widths, etc.) -- leave them alone.
+[LICENSE-*]
+indent_size = unset
+indent_style = unset
+max_line_length = unset
+trim_trailing_whitespace = unset
+
+# The metrics workflow writes these renders, and owns every byte of them: an SVG is one long line without a final
+# newline, the YAML data dump does not wrap long strings, and README.md carries long lines of inline HTML.
+[profile/{*.html,*.svg,*.yaml,README.md}]
 charset = unset
 end_of_line = unset
 insert_final_newline = unset

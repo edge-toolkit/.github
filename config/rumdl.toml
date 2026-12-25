@@ -1,6 +1,8 @@
 # rumdl Markdown linter configuration.
 # Every rule rumdl enables by default applies to every tracked Markdown file, with the line length raised to the
-# repo-wide 120-character limit.
+# repo-wide 120-character limit. profile/README.md is left out: github-metrics writes it as inline HTML. So is
+# profile/TEMPLATE.md, the template the tool fills to make it, which carries the same inline HTML.
 [global]
+exclude = ["profile/TEMPLATE.md", "profile/README.md"]
 line-length = 120
 respect-gitignore = true

@@ -3,8 +3,15 @@ user: edge-toolkit
 output_action: none
 notice_releases: false
 output_dir: profile
+# Markdown output writes each plugin's SVG into output_dir, as before, and the org's profile README, which links the
+# featured repositories and embeds the other SVGs. The README is generated: edit profile/TEMPLATE.md instead.
+filename: profile/README.md
+# The markdown is built from profile/TEMPLATE.md. Its own text is copied as is: the shields, stats.svg (whose chrome
+# sections have no markdown form), the licence and the footer; its markers place the plugin sections in README order.
+markdown: profile/TEMPLATE.md
 template: classic
 config:
+  output: markdown
   timezone: Australia/Perth
 plugins:
   achievements: true
@@ -12,6 +19,7 @@ plugins:
   activity: true
   activity_days: 30
   activity_limit: 8
+  effort: true
   habits: true
   habits_charts: false
   habits_days: 30
@@ -33,3 +41,4 @@ plugins:
   repositories_featured: edge-toolkit/core, edge-toolkit/research, edge-toolkit/docs
   stargazers: true
   stargazers_days: 90
+  stargazers_worldmap: true

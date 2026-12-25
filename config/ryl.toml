@@ -12,6 +12,8 @@ strict = true
 [lint.per-file-ignores]
 # A GitHub Actions trigger taking no filters is written as a bare key (`workflow_dispatch:`), the idiomatic form.
 "../.github/workflows/*.yaml" = ["empty-values"]
+# github-metrics writes this data dump, and doesn't wrap its long strings.
+"../profile/github-metrics.yaml" = ["line-length"]
 
 [lint.rules]
 brackets = "enable"

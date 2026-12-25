@@ -3,17 +3,19 @@ user: edge-toolkit
 output_action: none
 notice_releases: false
 combined: true
-filename: profile/github-metrics.json
+filename: profile/github-metrics.yaml
 template: classic
 config:
-  output: json
+  output: yaml
   timezone: Australia/Perth
 plugins:
   achievements: true
   achievements_display: compact
   activity: true
   activity_days: 30
-  activity_limit: 20
+  # GitHub's events API returns at most 300 events, so the HTML lists every one it serves.
+  activity_limit: 300
+  effort: true
   habits: true
   habits_charts: false
   habits_days: 30
@@ -34,3 +36,4 @@ plugins:
   repositories_featured: edge-toolkit/core, edge-toolkit/research, edge-toolkit/docs
   stargazers: true
   stargazers_days: 90
+  stargazers_worldmap: true

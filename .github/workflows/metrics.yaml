@@ -26,6 +26,8 @@ jobs:
         run: mise run render
 
       - name: Commit metrics
+        # Commit whatever rendered even when a config failed, so the profile README, rendered first, is kept.
+        if: ${{ !cancelled() }}
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
