@@ -1,0 +1,15 @@
+[package]
+name = "flakiness"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "github-metrics WASM plugin: test health from flakiness.io's keyless project API."
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+abi.workspace = true
+serde.workspace = true
+serde_json.workspace = true

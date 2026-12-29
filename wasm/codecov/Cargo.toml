@@ -1,0 +1,15 @@
+[package]
+name = "codecov"
+description = "github-metrics WASM plugin: per-repository code coverage from Codecov's keyless public API."
+publish = false
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+abi = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }

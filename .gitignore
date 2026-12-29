@@ -1,3 +1,5 @@
 mise.local.toml
 .lycheecache
 .ryl_cache/
+bin/
+wasm/target/

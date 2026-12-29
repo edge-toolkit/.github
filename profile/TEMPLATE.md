@@ -25,6 +25,14 @@
 
 <!-- github-metrics:effort -->
 
+<!-- github-metrics:openhub -->
+
+<!-- github-metrics:sloc -->
+
+<!-- github-metrics:codecov -->
+
+<!-- github-metrics:flakiness -->
+
 ## Licence
 
 Licensed under either of [Apache License, Version 2.0][apache] or [MIT license][mit] at your option.

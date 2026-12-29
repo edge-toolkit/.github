@@ -132,10 +132,10 @@
           </text>
           <rect x="170" y="192" width="16" height="16" rx="8" ry="8" fill="#58A6FF" fill-opacity="0.15" stroke="#58A6FF"/>
           <text x="178" y="203" font-size="10" fill="#58A6FF" text-anchor="middle">
-            6
+            7
           </text>
           <text x="52" y="218" font-size="12" fill="#666666">
-            Most popular repository has 6 stars
+            Most popular repository has 7 stars
           </text>
         </g>
         <g class="achievement c" data-rank="C" data-icon="people">

@@ -1,0 +1,15 @@
+[package]
+name = "sloc"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "github-metrics WASM plugin: lines of code per repository from sloc.xyz badges."
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+abi.workspace = true
+serde.workspace = true
+serde_json.workspace = true
