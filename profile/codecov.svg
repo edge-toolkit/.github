@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="170" viewBox="0 0 480 170" class="">
+  <defs>
+    <style/>
+  </defs>
+  <style>
+    svg{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;font-size:14px;color:#777}.repo-badges .badge.language::before{content:&#34;&#34;;display:inline-block;width:10px;height:10px;margin-right:5px;border-radius:50%;background-color:var(--lang-color,#959da5)}@keyframes animation-gauge{from{stroke-dasharray:0 329}}:root{--color-calendar-graph-day-bg:#ebedf0;--color-calendar-graph-day-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-bg:#9be9a8;--color-calendar-graph-day-L2-bg:#40c463;--color-calendar-graph-day-L3-bg:#30a14e;--color-calendar-graph-day-L4-bg:#216e39;--color-calendar-halloween-graph-day-L1-bg:#ffee4a;--color-calendar-halloween-graph-day-L2-bg:#ffc501;--color-calendar-halloween-graph-day-L3-bg:#fe9600;--color-calendar-halloween-graph-day-L4-bg:#03001c;--color-calendar-winter-graph-day-L1-bg:#0a3069;--color-calendar-winter-graph-day-L2-bg:#0969da;--color-calendar-winter-graph-day-L3-bg:#54aeff;--color-calendar-winter-graph-day-L4-bg:#b6e3ff;--color-calendar-graph-day-L4-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L3-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L2-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-border:rgba(27,31,35,0.06)}#metrics-end{width:100%}
+  </style>
+  <style/>
+  <g transform="translate(0,0)" class="plugin-codecov" data-plugin="codecov">
+    <g data-section="codecov">
+      <svg width="100%" height="170" viewBox="0 0 480 170">
+        <text x="0" y="14" font-size="12" fill="#555555">
+          core
+        </text>
+        <rect x="160" y="6" width="200" height="8" rx="4" fill="#eeeeee"/>
+        <rect x="160" y="6" width="187" height="8" rx="4" fill="#2da44e"/>
+        <text x="370" y="14" font-size="12" fill="#777777">
+          93.7%
+        </text>
+        <text x="0" y="34" font-size="12" fill="#555555">
+          research
+        </text>
+        <rect x="160" y="26" width="200" height="8" rx="4" fill="#eeeeee"/>
+        <rect x="160" y="26" width="170" height="8" rx="4" fill="#2da44e"/>
+        <text x="370" y="34" font-size="12" fill="#777777">
+          85.1%
+        </text>
+        <line x1="24" y1="152.0" x2="360" y2="152.0" stroke="#eeeeee" stroke-width="1"/>
+        <text x="20.0" y="155.0" font-size="9" fill="#aaaaaa" text-anchor="end">
+          0
+        </text>
+        <line x1="24" y1="107.0" x2="360" y2="107.0" stroke="#eeeeee" stroke-width="1"/>
+        <text x="20.0" y="110.0" font-size="9" fill="#aaaaaa" text-anchor="end">
+          50
+        </text>
+        <line x1="24" y1="62.0" x2="360" y2="62.0" stroke="#eeeeee" stroke-width="1"/>
+        <text x="20.0" y="65.0" font-size="9" fill="#aaaaaa" text-anchor="end">
+          100
+        </text>
+        <polyline points="24.0,101.3 38.0,96.3 52.0,91.6 80.0,92.7 94.0,92.8 108.0,92.3 136.0,93.4 150.0,89.1 164.0,86.5 178.0,85.6 192.0,84.6 206.0,82.6 220.0,81.3 234.0,77.9 248.0,75.0 262.0,73.6 276.0,73.0 290.0,73.8 304.0,72.2 318.0,71.9 332.0,69.0 346.0,71.6 360.0,71.0" fill="none" stroke="#4c71f2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <rect x="368.0" y="69.0" width="8" height="3" fill="#4c71f2"/>
+        <text x="380.0" y="72.0" font-size="10" fill="#777777">
+          core
+        </text>
+        <polyline points="332.0,95.1 346.0,75.8" fill="none" stroke="#8250df" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <rect x="368.0" y="83.0" width="8" height="3" fill="#8250df"/>
+        <text x="380.0" y="86.0" font-size="10" fill="#777777">
+          research
+        </text>
+        <text x="24" y="164.0" font-size="9" fill="#aaaaaa">
+          2026-07-06
+        </text>
+        <text x="360" y="164.0" font-size="9" fill="#aaaaaa" text-anchor="end">
+          2026-12-21
+        </text>
+      </svg>
+    </g>
+  </g>
+</svg>

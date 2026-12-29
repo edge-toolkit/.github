@@ -8,9 +8,11 @@ editorconfig-checker = "latest"
 gh = "latest"
 "github:owenlamont/ryl" = "latest"
 # The release's prebuilt metrics-cli: Go cannot install the v6 tags from source, as go.mod has no /v6 module path.
-"github:mjun0812/github-metrics" = "6.2.0"
+"github:mjun0812/github-metrics" = "6.4.0"
 "pipx:djlint" = "latest"
 go = "latest"
+# Builds the Open Hub WASM plugin (wasm/openhub/) for metrics-cli.
+rust = { version = "1.98", targets = "wasm32-wasip1" }
 gomplate = "latest"
 taplo = "latest"
 typos = "latest"
@@ -44,8 +46,25 @@ set -euo pipefail
 gomplate -d "m=${1:-profile/github-metrics.yaml}" -f github-metrics.html.tmpl -o "${2:-profile/github-metrics.html}"
 '''
 
+[tasks.wasm]
+description = "Build the WASM plugins (the wasm/ workspace) into bin/wasm/"
+run = '''
+#!/usr/bin/env bash
+set -euo pipefail
+cargo build --manifest-path wasm/Cargo.toml --release --target wasm32-wasip1
+mkdir -p bin/wasm
+for plugin in codecov flakiness openhub sloc; do
+  cp "wasm/target/wasm32-wasip1/release/$plugin.wasm" "bin/wasm/$plugin.wasm"
+done
+'''
+
+[tasks.wasm-test]
+description = "Run the WASM plugin workspace's tests on the host"
+run = "cargo test --manifest-path wasm/Cargo.toml --workspace"
+
 [tasks.render]
 description = "Render the metrics in config/metrics/ into profile/"
+depends = ["wasm"]
 depends_post = ["html"]
 run = '''
 #!/usr/bin/env bash
@@ -59,7 +78,9 @@ for c in config/metrics/*.yaml; do
 done
 failed=0
 for c in "${configs[@]}"; do
-  metrics-cli --no-env --config "$c" || {
+  metrics-cli --no-env --config "$c" \
+    --plugin plugins_wasm=bin/wasm/codecov.wasm,bin/wasm/flakiness.wasm,bin/wasm/openhub.wasm,bin/wasm/sloc.wasm \
+    --plugin plugins_wasm_network=yes || {
     echo "render: $c failed" >&2
     failed=1
   }

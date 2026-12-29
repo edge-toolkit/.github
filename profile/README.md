@@ -21,7 +21,7 @@
 <td>
 <a href="https://github.com/edge-toolkit/core"><b>edge-toolkit/core</b></a> <sub>created 1 Apr 2026</sub><br>
 edge platform supporting ML R&amp;D<br>
-<sub>Rust · Apache-2.0 · <a href="https://github.com/edge-toolkit/core/stargazers">★ 6</a> · <a href="https://github.com/edge-toolkit/core/forks">3 forks</a> · <a href="https://github.com/edge-toolkit/core/issues">0 issues</a> · <a href="https://github.com/edge-toolkit/core/pulls">229 pull requests</a></sub>
+<sub>Rust · Apache-2.0 · <a href="https://github.com/edge-toolkit/core/stargazers">★ 7</a> · <a href="https://github.com/edge-toolkit/core/forks">3 forks</a> · <a href="https://github.com/edge-toolkit/core/issues">0 issues</a> · <a href="https://github.com/edge-toolkit/core/pulls">231 pull requests</a></sub>
 </td>
 </tr>
 <tr>
@@ -50,14 +50,14 @@ edge platform supporting ML R&amp;D<br>
 <!-- github-metrics:activity:start -->
 ### Recent activity
 
-- Reviewed <a href="https://github.com/edge-toolkit/core/pull/229">#229 Add dart custom lints</a> opened by <a href="https://github.com/jayvdb">@jayvdb</a> in <a href="https://github.com/edge-toolkit/core">edge-toolkit/core</a> <sub>2026-12-24</sub>
-- Commented on <a href="https://github.com/edge-toolkit/core/pull/229">#229 Add dart custom lints</a> in <a href="https://github.com/edge-toolkit/core">edge-toolkit/core</a> <sub>2026-12-24</sub>
-- Reviewed <a href="https://github.com/edge-toolkit/core/pull/229">#229 Add dart custom lints</a> opened by <a href="https://github.com/jayvdb">@jayvdb</a> in <a href="https://github.com/edge-toolkit/core">edge-toolkit/core</a> <sub>2026-12-24</sub>
-- Commented on <a href="https://github.com/edge-toolkit/core/pull/229">#229 Add dart custom lints</a> in <a href="https://github.com/edge-toolkit/core">edge-toolkit/core</a> <sub>2026-12-24</sub>
-- Commented on <a href="https://github.com/edge-toolkit/core/pull/229">#229 Add dart custom lints</a> in <a href="https://github.com/edge-toolkit/core">edge-toolkit/core</a> <sub>2026-12-24</sub>
-- Commented on <a href="https://github.com/edge-toolkit/core/pull/229">#229 Add dart custom lints</a> in <a href="https://github.com/edge-toolkit/core">edge-toolkit/core</a> <sub>2026-12-24</sub>
-- Reviewed <a href="https://github.com/edge-toolkit/core/pull/229">#229 Add dart custom lints</a> opened by <a href="https://github.com/jayvdb">@jayvdb</a> in <a href="https://github.com/edge-toolkit/core">edge-toolkit/core</a> <sub>2026-12-24</sub>
-- Reviewed <a href="https://github.com/edge-toolkit/core/pull/229">#229 Add dart custom lints</a> opened by <a href="https://github.com/jayvdb">@jayvdb</a> in <a href="https://github.com/edge-toolkit/core">edge-toolkit/core</a> <sub>2026-12-24</sub>
+- Reviewed <a href="https://github.com/edge-toolkit/.github/pull/1">#1 Add profile plugins</a> opened by <a href="https://github.com/jayvdb">@jayvdb</a> in <a href="https://github.com/edge-toolkit/.github">edge-toolkit/.github</a> <sub>2026-12-29</sub>
+- Commented on <a href="https://github.com/edge-toolkit/.github/pull/1">#1 Add profile plugins</a> in <a href="https://github.com/edge-toolkit/.github">edge-toolkit/.github</a> <sub>2026-12-29</sub>
+- Commented on <a href="https://github.com/edge-toolkit/.github/issues/1">#1 Add profile plugins</a> in <a href="https://github.com/edge-toolkit/.github">edge-toolkit/.github</a> <sub>2026-12-29</sub>
+- Pushed to <a href="https://github.com/edge-toolkit/.github/commits/openhub"><code>openhub</code></a> in <a href="https://github.com/edge-toolkit/.github">edge-toolkit/.github</a> <sub>2026-12-29</sub>
+- Reviewed <a href="https://github.com/edge-toolkit/core/pull/231">#231 Rust 1.101</a> opened by <a href="https://github.com/jayvdb">@jayvdb</a> in <a href="https://github.com/edge-toolkit/core">edge-toolkit/core</a> <sub>2026-12-29</sub>
+- Commented on <a href="https://github.com/edge-toolkit/core/pull/231">#231 Rust 1.101</a> in <a href="https://github.com/edge-toolkit/core">edge-toolkit/core</a> <sub>2026-12-29</sub>
+- Commented on <a href="https://github.com/edge-toolkit/core/pull/231">#231 Rust 1.101</a> in <a href="https://github.com/edge-toolkit/core">edge-toolkit/core</a> <sub>2026-12-29</sub>
+- Commented on <a href="https://github.com/edge-toolkit/core/issues/231">#231 Rust 1.101</a> in <a href="https://github.com/edge-toolkit/core">edge-toolkit/core</a> <sub>2026-12-29</sub>
 <!-- github-metrics:activity:end -->
 
 <!-- github-metrics:habits:start -->
@@ -71,21 +71,71 @@ edge platform supporting ML R&amp;D<br>
 <!-- github-metrics:effort:start -->
 ### Development effort
 
-4 repositories · 156.4k lines of code · 20.8k comment lines
+4 repositories · 160k lines of code · 21k comment lines
 
 | Model | Effort | Schedule | Team | Cost |
 |---|--:|--:|--:|--:|
-| COCOMO II | 720 pm | 27 months | 29 FTE | $8.1m |
-| SEER-SEM | 862 pm | 19 months | 52 FTE | $9.7m |
-| COCOMO 81 | 470 pm | 23 months | 23 FTE | $5.3m |
+| COCOMO II | 736 pm | 28 months | 30 FTE | $8.3m |
+| SEER-SEM | 881 pm | 19 months | 53 FTE | $9.9m |
+| COCOMO 81 | 480 pm | 24 months | 24 FTE | $5.4m |
 
 | Repository | Code lines | COCOMO II | SEER-SEM | COCOMO 81 |
 |---|--:|--:|--:|--:|
-| <a href="https://github.com/edge-toolkit/core">edge-toolkit/core</a> | 118.6k | 561 pm · $6.3m | 689 pm · $7.8m | 361 pm · $4.1m |
+| <a href="https://github.com/edge-toolkit/core">edge-toolkit/core</a> | 120.7k | 572 pm · $6.4m | 704 pm · $7.9m | 368 pm · $4.1m |
 | <a href="https://github.com/edge-toolkit/research">edge-toolkit/research</a> | 37.1k | 156 pm · $1.8m | 171 pm · $1.9m | 107 pm · $1.2m |
-| <a href="https://github.com/edge-toolkit/.github">edge-toolkit/.github</a> | 806 | 2.3 pm · $26.1k | 1.7 pm · $19.4k | 1.9 pm · $21.5k |
+| <a href="https://github.com/edge-toolkit/.github">edge-toolkit/.github</a> | 2.3k | 7.2 pm · $81.1k | 6.0 pm · $67k | 5.6 pm · $63.6k |
 | <a href="https://github.com/edge-toolkit/docs">edge-toolkit/docs</a> | 4 | 0.0 pm · $76 | 0.0 pm · $33 | 0.0 pm · $82 |
 <!-- github-metrics:effort:end -->
+
+<!-- github-metrics:openhub:start -->
+### Open Hub
+
+| Project | Main language | Lines of code | Active contributors | Est. cost |
+|---|---|--:|--:|--:|
+| [edge-toolkit](https://openhub.net/p/edge-toolkit) | Rust | 141,163 | 3 | $2.0m (37 py) |
+
+edge-toolkit: Rust 57%, Python 23%, Dart 9%, 14 Other 11%
+
+- Mostly written in Rust
+- Short source control history
+- Average number of code comments
+- Small development team
+<!-- github-metrics:openhub:end -->
+
+<!-- github-metrics:sloc:start -->
+### Lines of code
+
+| Repository | Code | Comments | Blank | Total |
+|---|--:|--:|--:|--:|
+| [core](https://github.com/edge-toolkit/core) | 153,000 | 22,000 | 16,000 | 191,000 |
+| [research](https://github.com/edge-toolkit/research) | 42,000 | 1,800 | 3,800 | 47,600 |
+| [.github](https://github.com/edge-toolkit/.github) | 8,100 | 54 | 121 | 8,275 |
+| [docs](https://github.com/edge-toolkit/docs) | 1,600 | 51 | 542 | 2,193 |
+| **All** | **204,700** | **23,905** | **20,463** | **249,068** |
+
+_Counts from [sloc.xyz](https://sloc.xyz/) badges, which round, so every figure is approximate._
+<!-- github-metrics:sloc:end -->
+
+<!-- github-metrics:codecov:start -->
+### Code coverage
+
+| Repository | Language | Coverage |
+|---|---|--:|
+| [core](https://app.codecov.io/gh/edge-toolkit/core) | rust | 93.7% |
+| [research](https://app.codecov.io/gh/edge-toolkit/research) | python | 85.1% |
+
+<img src="codecov.svg" alt="coverage over time" width="480">
+<!-- github-metrics:codecov:end -->
+
+<!-- github-metrics:flakiness:start -->
+### Test health
+
+| Project | Latest tests | Flaked | Failing | Regressed | Skipped | Runs |
+|---|--:|--:|--:|--:|--:|--:|
+| [core](https://flakiness.io/edge-toolkit/core) | 5,276 | 0 | 0 | 0 | 0 | 2,888 |
+
+<img src="flakiness.svg" alt="tests run per day" width="480">
+<!-- github-metrics:flakiness:end -->
 
 ## Licence
 

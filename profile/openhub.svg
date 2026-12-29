@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="131" viewBox="0 0 480 131" class="">
+  <defs>
+    <style/>
+  </defs>
+  <style>
+    svg{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;font-size:14px;color:#777}.repo-badges .badge.language::before{content:&#34;&#34;;display:inline-block;width:10px;height:10px;margin-right:5px;border-radius:50%;background-color:var(--lang-color,#959da5)}@keyframes animation-gauge{from{stroke-dasharray:0 329}}:root{--color-calendar-graph-day-bg:#ebedf0;--color-calendar-graph-day-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-bg:#9be9a8;--color-calendar-graph-day-L2-bg:#40c463;--color-calendar-graph-day-L3-bg:#30a14e;--color-calendar-graph-day-L4-bg:#216e39;--color-calendar-halloween-graph-day-L1-bg:#ffee4a;--color-calendar-halloween-graph-day-L2-bg:#ffc501;--color-calendar-halloween-graph-day-L3-bg:#fe9600;--color-calendar-halloween-graph-day-L4-bg:#03001c;--color-calendar-winter-graph-day-L1-bg:#0a3069;--color-calendar-winter-graph-day-L2-bg:#0969da;--color-calendar-winter-graph-day-L3-bg:#54aeff;--color-calendar-winter-graph-day-L4-bg:#b6e3ff;--color-calendar-graph-day-L4-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L3-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L2-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-border:rgba(27,31,35,0.06)}#metrics-end{width:100%}
+  </style>
+  <style/>
+  <g transform="translate(0,0)" class="plugin-openhub" data-plugin="openhub">
+    <g data-section="openhub">
+      <svg width="100%" height="131" viewBox="0 0 480 131">
+        <text x="0" y="14" font-size="13" fill="#555555" font-weight="600">
+          edge-toolkit on Open Hub
+        </text>
+        <text x="0" y="32" font-size="12" fill="#777777">
+          Rust · 141,163 lines of code · 3 active contributors · $2.0m est. cost (37 person-years)
+        </text>
+        <text x="0" y="49" font-size="11" fill="#999999">
+          Rust 57%, Python 23%, Dart 9%, 14 Other 11%
+        </text>
+        <text x="0" y="65" font-size="11" fill="#777777">
+          • Mostly written in Rust
+        </text>
+        <text x="0" y="80" font-size="11" fill="#777777">
+          • Short source control history
+        </text>
+        <text x="0" y="95" font-size="11" fill="#777777">
+          • Average number of code comments
+        </text>
+        <text x="0" y="110" font-size="11" fill="#777777">
+          • Small development team
+        </text>
+      </svg>
+    </g>
+  </g>
+</svg>

@@ -21,13 +21,13 @@
         <text x="15" y="45" font-size="12" fill="#0366D6">
           4 repositories
         </text>
-        <rect x="102" y="30" width="127" height="22" rx="11" ry="11" fill="#58A6FF" fill-opacity="0.19"/>
+        <rect x="102" y="30" width="117" height="22" rx="11" ry="11" fill="#58A6FF" fill-opacity="0.19"/>
         <text x="112" y="45" font-size="12" fill="#0366D6">
-          156.4k lines of code
+          160k lines of code
         </text>
-        <rect x="234" y="30" width="130" height="22" rx="11" ry="11" fill="#58A6FF" fill-opacity="0.19"/>
-        <text x="244" y="45" font-size="12" fill="#0366D6">
-          20.8k comment lines
+        <rect x="224" y="30" width="120" height="22" rx="11" ry="11" fill="#58A6FF" fill-opacity="0.19"/>
+        <text x="234" y="45" font-size="12" fill="#0366D6">
+          21k comment lines
         </text>
         <text x="18" y="72" font-size="12" fill="#959da5">
           Model
@@ -48,46 +48,46 @@
           COCOMO II
         </text>
         <text x="180" y="90" font-size="14" fill="#777777" text-anchor="middle">
-          720 pm
+          736 pm
         </text>
         <text x="270" y="90" font-size="14" fill="#777777" text-anchor="middle">
-          27 months
+          28 months
         </text>
         <text x="355" y="90" font-size="14" fill="#777777" text-anchor="middle">
-          29 FTE
+          30 FTE
         </text>
         <text x="430" y="90" font-size="14" fill="#777777" text-anchor="middle">
-          $8.1m
+          $8.3m
         </text>
         <text x="18" y="110" font-size="14" fill="#777777">
           SEER-SEM
         </text>
         <text x="180" y="110" font-size="14" fill="#777777" text-anchor="middle">
-          862 pm
+          881 pm
         </text>
         <text x="270" y="110" font-size="14" fill="#777777" text-anchor="middle">
           19 months
         </text>
         <text x="355" y="110" font-size="14" fill="#777777" text-anchor="middle">
-          52 FTE
+          53 FTE
         </text>
         <text x="430" y="110" font-size="14" fill="#777777" text-anchor="middle">
-          $9.7m
+          $9.9m
         </text>
         <text x="18" y="130" font-size="14" fill="#777777">
           COCOMO 81
         </text>
         <text x="180" y="130" font-size="14" fill="#777777" text-anchor="middle">
-          470 pm
+          480 pm
         </text>
         <text x="270" y="130" font-size="14" fill="#777777" text-anchor="middle">
-          23 months
+          24 months
         </text>
         <text x="355" y="130" font-size="14" fill="#777777" text-anchor="middle">
-          23 FTE
+          24 FTE
         </text>
         <text x="430" y="130" font-size="14" fill="#777777" text-anchor="middle">
-          $5.3m
+          $5.4m
         </text>
         <text x="13" y="154" font-size="12" fill="#959da5">
           Repository
@@ -108,16 +108,16 @@
           edge-toolkit/core
         </text>
         <text x="188" y="172" font-size="14" fill="#777777" text-anchor="middle">
-          118.6k
+          120.7k
         </text>
         <text x="265" y="172" font-size="14" fill="#777777" text-anchor="middle">
-          561 pm
+          572 pm
         </text>
         <text x="349" y="172" font-size="14" fill="#777777" text-anchor="middle">
-          689 pm
+          704 pm
         </text>
         <text x="433" y="172" font-size="14" fill="#777777" text-anchor="middle">
-          361 pm
+          368 pm
         </text>
         <text x="13" y="192" font-size="14" fill="#777777">
           edge-toolkit/resea…
@@ -138,16 +138,16 @@
           edge-toolkit/.github
         </text>
         <text x="188" y="212" font-size="14" fill="#777777" text-anchor="middle">
-          806
+          2.3k
         </text>
         <text x="265" y="212" font-size="14" fill="#777777" text-anchor="middle">
-          2.3 pm
+          7.2 pm
         </text>
         <text x="349" y="212" font-size="14" fill="#777777" text-anchor="middle">
-          1.7 pm
+          6.0 pm
         </text>
         <text x="433" y="212" font-size="14" fill="#777777" text-anchor="middle">
-          1.9 pm
+          5.6 pm
         </text>
         <text x="13" y="232" font-size="14" fill="#777777">
           edge-toolkit/docs

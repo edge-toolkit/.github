@@ -15,6 +15,15 @@ config:
   timezone: Australia/Perth
 plugins:
   achievements: true
+  # The WASM plugins (the wasm/ workspace, built by `mise run wasm`); the
+  # render task passes plugins_wasm and plugins_wasm_network, which a config
+  # file cannot set.
+  codecov: true
+  flakiness: true
+  openhub: true
+  openhub_projects: edge-toolkit
+  sloc: true
+  sloc_repos: core,docs,research,.github
   achievements_display: detailed
   activity: true
   activity_days: 30
