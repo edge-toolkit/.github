@@ -10,8 +10,11 @@ dprint = "latest"
 editorconfig-checker = "latest"
 gh = "latest"
 "github:owenlamont/ryl" = "latest"
-# The release's prebuilt metrics-cli: Go cannot install the v6 tags from source, as go.mod has no /v6 module path.
-"github:mjun0812/github-metrics" = "6.4.0"
+# The fork branch org-gha-fix carrying the Actions-token organization fix; [env] below
+# fetches the module from the fork. Pin back to the "github:" release backend once the
+# fix is in an upstream release. Built from source by commit SHA, as Go cannot install
+# the v6 tags (go.mod has no /v6 module path).
+"go:github.com/mjun0812/github-metrics/cmd/metrics-cli" = "7784c6226bb5f47a83754e8063347a701328040f"
 "pipx:djlint" = "latest"
 go = "latest"
 # Builds the Open Hub WASM plugin (wasm/openhub/) for metrics-cli.
@@ -33,6 +36,15 @@ version = "lychee-v0.24.2"
 [tools."github:rvben/rumdl"]
 libc = "musl"
 version = "latest"
+
+# metrics-cli is taken from the jayvdb fork until the Actions-token organization fix
+# is released upstream: GOPRIVATE makes go fetch the module with git rather than the
+# module proxy, and the git url rewrite points that fetch at the fork.
+[env]
+GIT_CONFIG_COUNT = "1"
+GIT_CONFIG_KEY_0 = "url.https://github.com/jayvdb/github-metrics.insteadOf"
+GIT_CONFIG_VALUE_0 = "https://github.com/mjun0812/github-metrics"
+GOPRIVATE = "github.com/mjun0812/github-metrics"
 
 [vars]
 tmpl_files = "git ls-files -z --cached --others --exclude-standard '*.tmpl'"

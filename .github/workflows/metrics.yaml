@@ -19,29 +19,16 @@ jobs:
     permissions:
       contents: read
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
 
-      - uses: jdx/mise-action@v5
+      - uses: jdx/mise-action@52c224d3fd1306f28093070a2459b5ad26d3fcf7 # v5.8.0
 
-      # TEMPORARY: shows which organization fields the workflow token can read,
-      # to pin down why metrics-cli's profile lookup fails in CI. Remove once known.
-      - name: Probe the workflow token's view of the organization
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          echo '--- full profile query (as metrics-cli asks it)'
-          gh api graphql -f query='query { organization(login: "edge-toolkit") {
-            databaseId login name createdAt avatarUrl isVerified email description
-            packages(first: 0) { totalCount }
-            sponsorshipsAsSponsor(first: 0, activeOnly: true) { totalCount }
-            sponsorshipsAsMaintainer(first: 0, activeOnly: true) { totalCount }
-            membersWithRole(first: 0) { totalCount } } }' || true
-          echo '--- minimal identity query'
-          gh api graphql -f query='query { organization(login: "edge-toolkit") {
-            databaseId login name } }' || true
-
+      # The render needs metrics-cli's OrganizationBasic fallback: the
+      # workflow token is refused Organization.membersWithRole
+      # ("Resource not accessible by integration"), which nulls out the
+      # whole organization object of the full profile query.
       - name: Render metrics
         env:
           GITHUB_TOKEN: ${{ github.token }}
@@ -66,11 +53,11 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
 
-      - uses: jdx/mise-action@v5
+      - uses: jdx/mise-action@52c224d3fd1306f28093070a2459b5ad26d3fcf7 # v5.8.0
 
       - name: Render metrics
         env:
