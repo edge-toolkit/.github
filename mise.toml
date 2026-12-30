@@ -14,7 +14,7 @@ gh = "latest"
 # fetches the module from the fork. Pin back to the "github:" release backend once the
 # fix is in an upstream release. Built from source by commit SHA, as Go cannot install
 # the v6 tags (go.mod has no /v6 module path).
-"go:github.com/mjun0812/github-metrics/cmd/metrics-cli" = "7784c6226bb5f47a83754e8063347a701328040f"
+"go:github.com/mjun0812/github-metrics/cmd/metrics-cli" = "a3c5a00d0996472f54c4f302175c35d809725cc0"
 "pipx:djlint" = "latest"
 go = "latest"
 # Builds the Open Hub WASM plugin (wasm/openhub/) for metrics-cli.

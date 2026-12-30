@@ -50,13 +50,13 @@ edge platform supporting ML R&amp;D<br>
 <!-- github-metrics:activity:start -->
 ### Recent activity
 
+- Reviewed <a href="https://github.com/edge-toolkit/.github/pull/2">#2 Fix GHA</a> opened by <a href="https://github.com/jayvdb">@jayvdb</a> in <a href="https://github.com/edge-toolkit/.github">edge-toolkit/.github</a> <sub>2026-12-30</sub>
 - Commented on <a href="https://github.com/edge-toolkit/.github/issues/2">#2 Fix GHA</a> in <a href="https://github.com/edge-toolkit/.github">edge-toolkit/.github</a> <sub>2026-12-30</sub>
 - Reviewed <a href="https://github.com/edge-toolkit/.github/pull/2">#2 Fix GHA</a> opened by <a href="https://github.com/jayvdb">@jayvdb</a> in <a href="https://github.com/edge-toolkit/.github">edge-toolkit/.github</a> <sub>2026-12-30</sub>
+- Reviewed <a href="https://github.com/edge-toolkit/.github/pull/2">#2 Fix GHA</a> opened by <a href="https://github.com/jayvdb">@jayvdb</a> in <a href="https://github.com/edge-toolkit/.github">edge-toolkit/.github</a> <sub>2026-12-30</sub>
 - Commented on <a href="https://github.com/edge-toolkit/.github/pull/2">#2 Fix GHA</a> in <a href="https://github.com/edge-toolkit/.github">edge-toolkit/.github</a> <sub>2026-12-30</sub>
 - Reviewed <a href="https://github.com/edge-toolkit/.github/pull/2">#2 Fix GHA</a> opened by <a href="https://github.com/jayvdb">@jayvdb</a> in <a href="https://github.com/edge-toolkit/.github">edge-toolkit/.github</a> <sub>2026-12-30</sub>
 - Commented on <a href="https://github.com/edge-toolkit/.github/pull/2">#2 Fix GHA</a> in <a href="https://github.com/edge-toolkit/.github">edge-toolkit/.github</a> <sub>2026-12-30</sub>
-- Reviewed <a href="https://github.com/edge-toolkit/core/pull/232">#232 Add apfmt, not enabled</a> opened by <a href="https://github.com/jayvdb">@jayvdb</a> in <a href="https://github.com/edge-toolkit/core">edge-toolkit/core</a> <sub>2026-12-30</sub>
-- Commented on <a href="https://github.com/edge-toolkit/core/pull/232">#232 Add apfmt, not enabled</a> in <a href="https://github.com/edge-toolkit/core">edge-toolkit/core</a> <sub>2026-12-30</sub>
 - Reviewed <a href="https://github.com/edge-toolkit/core/pull/232">#232 Add apfmt, not enabled</a> opened by <a href="https://github.com/jayvdb">@jayvdb</a> in <a href="https://github.com/edge-toolkit/core">edge-toolkit/core</a> <sub>2026-12-30</sub>
 <!-- github-metrics:activity:end -->
 

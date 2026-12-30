@@ -103,13 +103,31 @@ plugins:
   activity:
     days: 30
     events:
+      - actor: cubic-dev-ai[bot]
+        date: "2026-12-30T04:03:12Z"
+        number: 2
+        repo: edge-toolkit/.github
+        review: approved
+        title: Fix GHA
+        type: PullRequestReviewEvent
+        user: jayvdb
+        visibility: public
       - actor: sonarqubecloud[bot]
-        date: "2026-12-30T03:48:41Z"
+        date: "2026-12-30T04:01:44Z"
         number: 2
         "on": issue
         repo: edge-toolkit/.github
         title: Fix GHA
         type: IssueCommentEvent
+        user: jayvdb
+        visibility: public
+      - actor: cubic-dev-ai[bot]
+        date: "2026-12-30T03:50:15Z"
+        number: 2
+        repo: edge-toolkit/.github
+        review: approved
+        title: Fix GHA
+        type: PullRequestReviewEvent
         user: jayvdb
         visibility: public
       - actor: cubic-dev-ai[bot]
@@ -242,10 +260,10 @@ plugins:
         actor: jayvdb
         date: "2026-12-30T01:43:39Z"
         files:
-          changed: 2
+          changed: 15
         lines:
-          added: 66
-          deleted: 11
+          added: 1059
+          deleted: 1127
         number: 2
         repo: edge-toolkit/.github
         title: Fix GHA
@@ -941,29 +959,6 @@ plugins:
         type: PullRequestReviewCommentEvent
         user: jayvdb
         visibility: public
-      - actor: coderabbitai[bot]
-        date: "2026-12-25T06:56:09Z"
-        number: 231
-        "on": pr
-        repo: edge-toolkit/core
-        title: Rust 1.101
-        type: PullRequestReviewCommentEvent
-        user: jayvdb
-        visibility: public
-      - actor: jayvdb
-        date: "2026-12-24T21:46:35Z"
-        ref:
-          name: app-linux
-          type: branch
-        repo: edge-toolkit/core
-        type: DeleteEvent
-        visibility: public
-      - actor: jayvdb
-        branch: dart-ignore-rule
-        date: "2026-12-23T22:53:51Z"
-        repo: edge-toolkit/core
-        type: PushEvent
-        visibility: public
     mode: user
   effort:
     costs: true
@@ -1351,7 +1346,7 @@ plugins:
         - 0
         - 6
         - 0
-        - 1
+        - 0
         - 1
         - 0
       hours:
@@ -1361,7 +1356,7 @@ plugins:
         - 0
         - 0
         - 0
-        - 1
+        - 0
         - 0
         - 0
         - 0
@@ -1383,7 +1378,7 @@ plugins:
     days: 30
     facts:
       charsPerLine: 0
-      commitsPerDay: 0.26666666666666666
+      commitsPerDay: 0.23333333333333334
       indentStyle: spaces
       linesPerCommit: 0
     factsEnabled: true
@@ -1464,66 +1459,23 @@ plugins:
       - most-used
       - recently-used
     unique: 11
-  languages.indepth:
-    analyzed:
-      - edge-toolkit/.github
-      - edge-toolkit/core
-      - edge-toolkit/docs
-      - edge-toolkit/research
-    other:
-      color: '#cccccc'
-      count: 0
-      name: Other
-      size: 0
-      value: 0
-    repositories:
-      edge-toolkit/.github:
-        bytes: {}
-        missed:
-          bytes: 0
-          lines: 0
-      edge-toolkit/core:
-        bytes: {}
-        missed:
-          bytes: 0
-          lines: 0
-      edge-toolkit/docs:
-        bytes: {}
-        missed:
-          bytes: 0
-          lines: 0
-      edge-toolkit/research:
-        bytes: {}
-        missed:
-          bytes: 0
-          lines: 0
-    total:
-      bytes: {}
-      missed:
-        bytes: 0
-        lines: 0
   languages.recent:
-    commits: 8
+    commits: 0
     days: 30
-    favorites:
-      - color: '#00B4AB'
-        count: 22
-        name: Dart
-        size: 293
-        value: 1
-    files: 212
-    latest: 6
-    load: 8
+    favorites: []
+    files: 0
+    latest: 0
+    load: 7
     other:
-      color: '#cccccc'
+      color: ""
       count: 0
-      name: Other
+      name: ""
       size: 0
       value: 0
     repos:
       - edge-toolkit/.github
       - edge-toolkit/core
-    total: 30671
+    total: 0
   people:
     counts:
       members: 5
@@ -1902,7 +1854,7 @@ user:
     totalCount: 0
   repositories:
     totalCount: 4
-    totalDiskUsage: 18052
+    totalDiskUsage: 18063
   sponsorshipsAsMaintainer:
     totalCount: 0
   sponsorshipsAsSponsor:
