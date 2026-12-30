@@ -1,13 +1,14 @@
 ---
 name: Metrics
 "on":
+  pull_request:
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: metrics
+  group: metrics-${{ github.ref }}
 
 jobs:
   metrics:
@@ -25,9 +26,16 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: mise run render
 
+      - name: Show what a dispatch run would commit (dry run)
+        if: ${{ github.event_name == 'pull_request' && !cancelled() }}
+        run: |
+          git add profile
+          git diff --cached --stat
+
       - name: Commit metrics
         # Commit whatever rendered even when a config failed, so the profile README, rendered first, is kept.
-        if: ${{ !cancelled() }}
+        # Never on pull_request: those runs are render-only dry runs.
+        if: ${{ github.event_name == 'workflow_dispatch' && !cancelled() }}
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: |

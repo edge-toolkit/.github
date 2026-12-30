@@ -19,18 +19,19 @@ typos = "latest"
 uv = "latest"
 zizmor = "latest"
 
-# lychee takes its musl build on Linux, as the gnu one needs a newer glibc than older hosts carry.
+# Pinned: the v0.25.0 release dropped half its targets (no macOS arm64, no musl);
+# lychee-v0.24.2 is the last complete one. musl on Linux, as the gnu build needs
+# a newer glibc than older hosts carry.
 [tools."github:lycheeverse/lychee"]
-asset_pattern = "{{ vars.musl_pattern }}"
-version = "latest"
+libc = "musl"
+version = "lychee-v0.24.2"
 
 # The Markdown linter behind rumdl-check; musl on Linux for the same reason as lychee.
 [tools."github:rvben/rumdl"]
-asset_pattern = "{{ vars.musl_pattern }}"
+libc = "musl"
 version = "latest"
 
 [vars]
-musl_pattern = '{% raw %}*-{{ x86_64_arch }}-*{{ os(linux="musl.t", macos="darwin.t", windows="msvc.z") }}*{% endraw %}'
 tmpl_files = "git ls-files -z --cached --others --exclude-standard '*.tmpl'"
 toml_files = "git ls-files -z --cached --others --exclude-standard '*.toml'"
 
