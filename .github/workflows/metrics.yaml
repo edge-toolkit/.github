@@ -5,15 +5,66 @@ name: Metrics
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: metrics-${{ github.ref }}
 
 jobs:
+  dry-run:
+    name: Render metrics (dry run)
+    # Render-only: no write permission, so a PR cannot push with the workflow token.
+    if: ${{ github.event_name == 'pull_request' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - uses: jdx/mise-action@v5
+
+      # TEMPORARY: shows which organization fields the workflow token can read,
+      # to pin down why metrics-cli's profile lookup fails in CI. Remove once known.
+      - name: Probe the workflow token's view of the organization
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          echo '--- full profile query (as metrics-cli asks it)'
+          gh api graphql -f query='query { organization(login: "edge-toolkit") {
+            databaseId login name createdAt avatarUrl isVerified email description
+            packages(first: 0) { totalCount }
+            sponsorshipsAsSponsor(first: 0, activeOnly: true) { totalCount }
+            sponsorshipsAsMaintainer(first: 0, activeOnly: true) { totalCount }
+            membersWithRole(first: 0) { totalCount } } }' || true
+          echo '--- minimal identity query'
+          gh api graphql -f query='query { organization(login: "edge-toolkit") {
+            databaseId login name } }' || true
+
+      - name: Render metrics
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: mise run render
+
+      - name: Show what a dispatch run would commit
+        if: ${{ !cancelled() }}
+        run: |
+          git add profile
+          # Same guard as the dispatch commit step: a render that changed only
+          # "Last updated <time>" stamps has nothing a dispatch run would commit.
+          if git diff --cached --quiet -I 'Last updated '; then
+            echo 'A dispatch run would have nothing to commit.'
+          else
+            git diff --cached --stat -I 'Last updated '
+          fi
+
   metrics:
     name: Generate metrics
+    if: ${{ github.event_name == 'workflow_dispatch' }}
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v7
         with:
@@ -26,16 +77,9 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: mise run render
 
-      - name: Show what a dispatch run would commit (dry run)
-        if: ${{ github.event_name == 'pull_request' && !cancelled() }}
-        run: |
-          git add profile
-          git diff --cached --stat
-
       - name: Commit metrics
         # Commit whatever rendered even when a config failed, so the profile README, rendered first, is kept.
-        # Never on pull_request: those runs are render-only dry runs.
-        if: ${{ github.event_name == 'workflow_dispatch' && !cancelled() }}
+        if: ${{ !cancelled() }}
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: |

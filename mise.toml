@@ -1,3 +1,6 @@
+# The per-tool libc option below needs this; older mise would silently pick gnu builds.
+min_version = "2026.11.10"
+
 [tools]
 "aqua:gitleaks/gitleaks" = "latest"
 "aqua:koalaman/shellcheck" = "latest"
