@@ -21,7 +21,7 @@
 <td>
 <a href="https://github.com/edge-toolkit/core"><b>edge-toolkit/core</b></a> <sub>created 1 Apr 2026</sub><br>
 edge platform supporting ML R&amp;D<br>
-<sub>Rust · Apache-2.0 · <a href="https://github.com/edge-toolkit/core/stargazers">★ 7</a> · <a href="https://github.com/edge-toolkit/core/forks">3 forks</a> · <a href="https://github.com/edge-toolkit/core/issues">0 issues</a> · <a href="https://github.com/edge-toolkit/core/pulls">231 pull requests</a></sub>
+<sub>Rust · Apache-2.0 · <a href="https://github.com/edge-toolkit/core/stargazers">★ 7</a> · <a href="https://github.com/edge-toolkit/core/forks">3 forks</a> · <a href="https://github.com/edge-toolkit/core/issues">0 issues</a> · <a href="https://github.com/edge-toolkit/core/pulls">232 pull requests</a></sub>
 </td>
 </tr>
 <tr>
@@ -50,14 +50,14 @@ edge platform supporting ML R&amp;D<br>
 <!-- github-metrics:activity:start -->
 ### Recent activity
 
-- Reviewed <a href="https://github.com/edge-toolkit/.github/pull/1">#1 Add profile plugins</a> opened by <a href="https://github.com/jayvdb">@jayvdb</a> in <a href="https://github.com/edge-toolkit/.github">edge-toolkit/.github</a> <sub>2026-12-29</sub>
-- Commented on <a href="https://github.com/edge-toolkit/.github/pull/1">#1 Add profile plugins</a> in <a href="https://github.com/edge-toolkit/.github">edge-toolkit/.github</a> <sub>2026-12-29</sub>
-- Commented on <a href="https://github.com/edge-toolkit/.github/issues/1">#1 Add profile plugins</a> in <a href="https://github.com/edge-toolkit/.github">edge-toolkit/.github</a> <sub>2026-12-29</sub>
-- Pushed to <a href="https://github.com/edge-toolkit/.github/commits/openhub"><code>openhub</code></a> in <a href="https://github.com/edge-toolkit/.github">edge-toolkit/.github</a> <sub>2026-12-29</sub>
-- Reviewed <a href="https://github.com/edge-toolkit/core/pull/231">#231 Rust 1.101</a> opened by <a href="https://github.com/jayvdb">@jayvdb</a> in <a href="https://github.com/edge-toolkit/core">edge-toolkit/core</a> <sub>2026-12-29</sub>
-- Commented on <a href="https://github.com/edge-toolkit/core/pull/231">#231 Rust 1.101</a> in <a href="https://github.com/edge-toolkit/core">edge-toolkit/core</a> <sub>2026-12-29</sub>
-- Commented on <a href="https://github.com/edge-toolkit/core/pull/231">#231 Rust 1.101</a> in <a href="https://github.com/edge-toolkit/core">edge-toolkit/core</a> <sub>2026-12-29</sub>
-- Commented on <a href="https://github.com/edge-toolkit/core/issues/231">#231 Rust 1.101</a> in <a href="https://github.com/edge-toolkit/core">edge-toolkit/core</a> <sub>2026-12-29</sub>
+- Commented on <a href="https://github.com/edge-toolkit/.github/issues/2">#2 Fix GHA</a> in <a href="https://github.com/edge-toolkit/.github">edge-toolkit/.github</a> <sub>2026-12-30</sub>
+- Reviewed <a href="https://github.com/edge-toolkit/.github/pull/2">#2 Fix GHA</a> opened by <a href="https://github.com/jayvdb">@jayvdb</a> in <a href="https://github.com/edge-toolkit/.github">edge-toolkit/.github</a> <sub>2026-12-30</sub>
+- Commented on <a href="https://github.com/edge-toolkit/.github/pull/2">#2 Fix GHA</a> in <a href="https://github.com/edge-toolkit/.github">edge-toolkit/.github</a> <sub>2026-12-30</sub>
+- Reviewed <a href="https://github.com/edge-toolkit/.github/pull/2">#2 Fix GHA</a> opened by <a href="https://github.com/jayvdb">@jayvdb</a> in <a href="https://github.com/edge-toolkit/.github">edge-toolkit/.github</a> <sub>2026-12-30</sub>
+- Commented on <a href="https://github.com/edge-toolkit/.github/pull/2">#2 Fix GHA</a> in <a href="https://github.com/edge-toolkit/.github">edge-toolkit/.github</a> <sub>2026-12-30</sub>
+- Reviewed <a href="https://github.com/edge-toolkit/core/pull/232">#232 Add apfmt, not enabled</a> opened by <a href="https://github.com/jayvdb">@jayvdb</a> in <a href="https://github.com/edge-toolkit/core">edge-toolkit/core</a> <sub>2026-12-30</sub>
+- Commented on <a href="https://github.com/edge-toolkit/core/pull/232">#232 Add apfmt, not enabled</a> in <a href="https://github.com/edge-toolkit/core">edge-toolkit/core</a> <sub>2026-12-30</sub>
+- Reviewed <a href="https://github.com/edge-toolkit/core/pull/232">#232 Add apfmt, not enabled</a> opened by <a href="https://github.com/jayvdb">@jayvdb</a> in <a href="https://github.com/edge-toolkit/core">edge-toolkit/core</a> <sub>2026-12-30</sub>
 <!-- github-metrics:activity:end -->
 
 <!-- github-metrics:habits:start -->
@@ -71,19 +71,19 @@ edge platform supporting ML R&amp;D<br>
 <!-- github-metrics:effort:start -->
 ### Development effort
 
-4 repositories · 160k lines of code · 21k comment lines
+4 repositories · 160.9k lines of code · 21.2k comment lines
 
 | Model | Effort | Schedule | Team | Cost |
 |---|--:|--:|--:|--:|
-| COCOMO II | 736 pm | 28 months | 30 FTE | $8.3m |
-| SEER-SEM | 881 pm | 19 months | 53 FTE | $9.9m |
-| COCOMO 81 | 480 pm | 24 months | 24 FTE | $5.4m |
+| COCOMO II | 738 pm | 28 months | 31 FTE | $8.3m |
+| SEER-SEM | 883 pm | 19 months | 54 FTE | $9.9m |
+| COCOMO 81 | 482 pm | 24 months | 24 FTE | $5.4m |
 
 | Repository | Code lines | COCOMO II | SEER-SEM | COCOMO 81 |
 |---|--:|--:|--:|--:|
-| <a href="https://github.com/edge-toolkit/core">edge-toolkit/core</a> | 120.7k | 572 pm · $6.4m | 704 pm · $7.9m | 368 pm · $4.1m |
+| <a href="https://github.com/edge-toolkit/core">edge-toolkit/core</a> | 120.5k | 571 pm · $6.4m | 703 pm · $7.9m | 368 pm · $4.1m |
 | <a href="https://github.com/edge-toolkit/research">edge-toolkit/research</a> | 37.1k | 156 pm · $1.8m | 171 pm · $1.9m | 107 pm · $1.2m |
-| <a href="https://github.com/edge-toolkit/.github">edge-toolkit/.github</a> | 2.3k | 7.2 pm · $81.1k | 6.0 pm · $67k | 5.6 pm · $63.6k |
+| <a href="https://github.com/edge-toolkit/.github">edge-toolkit/.github</a> | 3.3k | 11 pm · $121.4k | 9.2 pm · $104k | 8.3 pm · $93.5k |
 | <a href="https://github.com/edge-toolkit/docs">edge-toolkit/docs</a> | 4 | 0.0 pm · $76 | 0.0 pm · $33 | 0.0 pm · $82 |
 <!-- github-metrics:effort:end -->
 
@@ -121,7 +121,7 @@ _Counts from [sloc.xyz](https://sloc.xyz/) badges, which round, so every figure 
 
 | Repository | Language | Coverage |
 |---|---|--:|
-| [core](https://app.codecov.io/gh/edge-toolkit/core) | rust | 93.7% |
+| [core](https://app.codecov.io/gh/edge-toolkit/core) | rust | 92.2% |
 | [research](https://app.codecov.io/gh/edge-toolkit/research) | python | 85.1% |
 
 <img src="codecov.svg" alt="coverage over time" width="480">
@@ -132,7 +132,7 @@ _Counts from [sloc.xyz](https://sloc.xyz/) badges, which round, so every figure 
 
 | Project | Latest tests | Flaked | Failing | Regressed | Skipped | Runs |
 |---|--:|--:|--:|--:|--:|--:|
-| [core](https://flakiness.io/edge-toolkit/core) | 5,276 | 0 | 0 | 0 | 0 | 2,888 |
+| [core](https://flakiness.io/edge-toolkit/core) | 5,147 | 0 | 0 | 0 | 0 | 2,960 |
 
 <img src="flakiness.svg" alt="tests run per day" width="480">
 <!-- github-metrics:flakiness:end -->

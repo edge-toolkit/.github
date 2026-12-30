@@ -9,7 +9,7 @@
   {{- if ge $b 1073741824.0 }}{{ printf "%.1f GB" (math.Div $b 1073741824.0) -}}
   {{- else if ge $b 1048576.0 }}{{ printf "%.1f MB" (math.Div $b 1048576.0) -}}
   {{- else if ge $b 1024.0 }}{{ printf "%.1f kB" (math.Div $b 1024.0) -}}
-{{- else }}{{ printf "%.0f B" $b }}{{ end -}}
+  {{- else }}{{ printf "%.0f B" $b }}{{ end -}}
 {{- end -}}
 {{- /* event describes one activity event, linking the pull request or issue it acted on. */ -}}
 {{- define "event" -}}
@@ -168,8 +168,8 @@ footer { margin-top: 2rem; font-size: .85rem; }
         </p>
       {{- end }}
     {{- end }}
-    {{- $f := $p.repositories }}
-    {{- if and (not (index $f "skipped")) (index $f "featured") }}
+    {{- $f := index $p "repositories" }}
+    {{- if and $f (not (index $f "skipped")) (index $f "featured") }}
       <h2>Featured repositories</h2>
       <table>
         <thead>
@@ -207,9 +207,9 @@ footer { margin-top: 2rem; font-size: .85rem; }
         </tbody>
       </table>
     {{- end }}
-    {{- $pe := $p.people }}
-    {{- if not (index $pe "skipped") }}
-      {{- with index $pe.types "members" }}
+    {{- $pe := index $p "people" }}
+    {{- if and $pe (not (index $pe "skipped")) (index $pe "types") }}
+      {{- with index (index $pe "types") "members" }}
         <h2>Members <span class="muted">({{ template "n" (index $pe "counts" "members") }})</span></h2>
         <ul class="people">
           {{- range . }}
@@ -223,28 +223,28 @@ footer { margin-top: 2rem; font-size: .85rem; }
         </ul>
       {{- end }}
     {{- end }}
-    {{- $l := $p.languages }}
+    {{- $l := index $p "languages" }}
     {{- $li := index $p "languages.indepth" }}
     {{- if and $li (not (index $li "skipped")) (index $li "favorites") }}
       <h2>Most used languages <span class="muted">({{ len $li.analyzed }} repositories analyzed)</span></h2>
       {{ template "langs" $li.favorites }}
-    {{- else if not (index $l "skipped") }}
+    {{- else if and $l (not (index $l "skipped")) (index $l "favorites") }}
       <h2>Most used languages</h2>
       {{ template "langs" $l.favorites }}
     {{- end }}
     {{- $lr := index $p "languages.recent" }}
-    {{- if and $lr (not (index $lr "skipped")) $lr.favorites }}
+    {{- if and $lr (not (index $lr "skipped")) (index $lr "favorites") }}
       <h2>
         Recently used languages <span class="muted">({{ template "n" $lr.commits }} commits,
         {{ template "n" $lr.files }} files, last {{ template "n" $lr.days }} days)</span>
       </h2>
       {{ template "langs" $lr.favorites }}
-      {{- with $lr.repos }}
+      {{- with index $lr "repos" }}
         <p class="muted">From: {{ join . ", " }}</p>
       {{- end }}
     {{- end }}
-    {{- $ac := $p.activity }}
-    {{- if and (not (index $ac "skipped")) $ac.events }}
+    {{- $ac := index $p "activity" }}
+    {{- if and $ac (not (index $ac "skipped")) (index $ac "events") }}
       {{- $loc := (time.ParseInLocation "2006" $m.config.timezone.name "2000").Location }}
       {{- $oldest := index $ac.events (math.Sub (len $ac.events) 1) }}
       <h2>
@@ -273,8 +273,8 @@ footer { margin-top: 2rem; font-size: .85rem; }
         </tbody>
       </table>
     {{- end }}
-    {{- $h := $p.habits }}
-    {{- if and $h (not (index $h "skipped")) }}
+    {{- $h := index $p "habits" }}
+    {{- if and $h (not (index $h "skipped")) (index $h "charts") }}
       <h2>Coding habits <span class="muted">(last {{ template "n" $h.days }} days)</span></h2>
       {{- $dn := coll.Slice "Sun" "Mon" "Tue" "Wed" "Thu" "Fri" "Sat" }}
       {{- $hmax := 0.0 }}
@@ -343,8 +343,8 @@ footer { margin-top: 2rem; font-size: .85rem; }
         {{- end }}
       {{- end }}
     {{- end }}
-    {{- $sg := $p.stargazers }}
-    {{- if and (not (index $sg "skipped")) $sg.charts.series }}
+    {{- $sg := index $p "stargazers" }}
+    {{- if and $sg (not (index $sg "skipped")) (index $sg "charts") (index (index $sg "charts") "series") }}
       {{- $series := $sg.charts.series }}
       {{- $last := index $series (math.Sub (len $series) 1) }}
       {{- $new := 0 }}
@@ -352,8 +352,8 @@ footer { margin-top: 2rem; font-size: .85rem; }
       <h2>Stargazers</h2>
       <p>{{ template "n" $last.count }} stargazers, {{ template "n" $new }} new in the last {{ len $series }} days.</p>
     {{- end }}
-    {{- $a := $p.achievements }}
-    {{- if and (not (index $a "skipped")) $a.list }}
+    {{- $a := index $p "achievements" }}
+    {{- if and $a (not (index $a "skipped")) (index $a "list") }}
       <h2>Achievements</h2>
       <table>
         <tbody>
