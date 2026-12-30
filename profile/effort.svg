@@ -21,13 +21,13 @@
         <text x="15" y="45" font-size="12" fill="#0366D6">
           4 repositories
         </text>
-        <rect x="102" y="30" width="117" height="22" rx="11" ry="11" fill="#58A6FF" fill-opacity="0.19"/>
+        <rect x="102" y="30" width="127" height="22" rx="11" ry="11" fill="#58A6FF" fill-opacity="0.19"/>
         <text x="112" y="45" font-size="12" fill="#0366D6">
-          160k lines of code
+          160.9k lines of code
         </text>
-        <rect x="224" y="30" width="120" height="22" rx="11" ry="11" fill="#58A6FF" fill-opacity="0.19"/>
-        <text x="234" y="45" font-size="12" fill="#0366D6">
-          21k comment lines
+        <rect x="234" y="30" width="130" height="22" rx="11" ry="11" fill="#58A6FF" fill-opacity="0.19"/>
+        <text x="244" y="45" font-size="12" fill="#0366D6">
+          21.2k comment lines
         </text>
         <text x="18" y="72" font-size="12" fill="#959da5">
           Model
@@ -48,13 +48,13 @@
           COCOMO II
         </text>
         <text x="180" y="90" font-size="14" fill="#777777" text-anchor="middle">
-          736 pm
+          738 pm
         </text>
         <text x="270" y="90" font-size="14" fill="#777777" text-anchor="middle">
           28 months
         </text>
         <text x="355" y="90" font-size="14" fill="#777777" text-anchor="middle">
-          30 FTE
+          31 FTE
         </text>
         <text x="430" y="90" font-size="14" fill="#777777" text-anchor="middle">
           $8.3m
@@ -63,13 +63,13 @@
           SEER-SEM
         </text>
         <text x="180" y="110" font-size="14" fill="#777777" text-anchor="middle">
-          881 pm
+          883 pm
         </text>
         <text x="270" y="110" font-size="14" fill="#777777" text-anchor="middle">
           19 months
         </text>
         <text x="355" y="110" font-size="14" fill="#777777" text-anchor="middle">
-          53 FTE
+          54 FTE
         </text>
         <text x="430" y="110" font-size="14" fill="#777777" text-anchor="middle">
           $9.9m
@@ -78,7 +78,7 @@
           COCOMO 81
         </text>
         <text x="180" y="130" font-size="14" fill="#777777" text-anchor="middle">
-          480 pm
+          482 pm
         </text>
         <text x="270" y="130" font-size="14" fill="#777777" text-anchor="middle">
           24 months
@@ -108,13 +108,13 @@
           edge-toolkit/core
         </text>
         <text x="188" y="172" font-size="14" fill="#777777" text-anchor="middle">
-          120.7k
+          120.5k
         </text>
         <text x="265" y="172" font-size="14" fill="#777777" text-anchor="middle">
-          572 pm
+          571 pm
         </text>
         <text x="349" y="172" font-size="14" fill="#777777" text-anchor="middle">
-          704 pm
+          703 pm
         </text>
         <text x="433" y="172" font-size="14" fill="#777777" text-anchor="middle">
           368 pm
@@ -138,16 +138,16 @@
           edge-toolkit/.github
         </text>
         <text x="188" y="212" font-size="14" fill="#777777" text-anchor="middle">
-          2.3k
+          3.3k
         </text>
         <text x="265" y="212" font-size="14" fill="#777777" text-anchor="middle">
-          7.2 pm
+          11 pm
         </text>
         <text x="349" y="212" font-size="14" fill="#777777" text-anchor="middle">
-          6.0 pm
+          9.2 pm
         </text>
         <text x="433" y="212" font-size="14" fill="#777777" text-anchor="middle">
-          5.6 pm
+          8.3 pm
         </text>
         <text x="13" y="232" font-size="14" fill="#777777">
           edge-toolkit/docs

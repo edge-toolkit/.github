@@ -1,24 +1,63 @@
 ---
 name: Metrics
 "on":
+  pull_request:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
-  group: metrics
+  group: metrics-${{ github.ref }}
 
 jobs:
-  metrics:
-    name: Generate metrics
+  dry-run:
+    name: Render metrics (dry run)
+    # Render-only: no write permission, so a PR cannot push with the workflow token.
+    if: ${{ github.event_name == 'pull_request' }}
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
 
-      - uses: jdx/mise-action@v5
+      - uses: jdx/mise-action@52c224d3fd1306f28093070a2459b5ad26d3fcf7 # v5.8.0
+
+      # The render needs metrics-cli's OrganizationBasic fallback: the
+      # workflow token is refused Organization.membersWithRole
+      # ("Resource not accessible by integration"), which nulls out the
+      # whole organization object of the full profile query.
+      - name: Render metrics
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: mise run render
+
+      - name: Show what a dispatch run would commit
+        if: ${{ !cancelled() }}
+        run: |
+          git add profile
+          # Same guard as the dispatch commit step: a render that changed only
+          # "Last updated <time>" stamps has nothing a dispatch run would commit.
+          if git diff --cached --quiet -I 'Last updated '; then
+            echo 'A dispatch run would have nothing to commit.'
+          else
+            git diff --cached --stat -I 'Last updated '
+          fi
+
+  metrics:
+    name: Generate metrics
+    if: ${{ github.event_name == 'workflow_dispatch' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: jdx/mise-action@52c224d3fd1306f28093070a2459b5ad26d3fcf7 # v5.8.0
 
       - name: Render metrics
         env:

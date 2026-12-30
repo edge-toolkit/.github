@@ -7,12 +7,12 @@ computed:
       Apache-2.0: 2
   repositories:
     count: 4
-    deployments: 84
+    deployments: 85
     forked: 0
     forks: 3
     issues: 0
     languages: {}
-    pullRequests: 252
+    pullRequests: 254
     releases: 10
     stargazers: 9
     watchers: 3
@@ -104,6 +104,422 @@ plugins:
     days: 30
     events:
       - actor: cubic-dev-ai[bot]
+        date: "2026-12-30T04:03:12Z"
+        number: 2
+        repo: edge-toolkit/.github
+        review: approved
+        title: Fix GHA
+        type: PullRequestReviewEvent
+        user: jayvdb
+        visibility: public
+      - actor: sonarqubecloud[bot]
+        date: "2026-12-30T04:01:44Z"
+        number: 2
+        "on": issue
+        repo: edge-toolkit/.github
+        title: Fix GHA
+        type: IssueCommentEvent
+        user: jayvdb
+        visibility: public
+      - actor: cubic-dev-ai[bot]
+        date: "2026-12-30T03:50:15Z"
+        number: 2
+        repo: edge-toolkit/.github
+        review: approved
+        title: Fix GHA
+        type: PullRequestReviewEvent
+        user: jayvdb
+        visibility: public
+      - actor: cubic-dev-ai[bot]
+        date: "2026-12-30T02:48:45Z"
+        number: 2
+        repo: edge-toolkit/.github
+        review: commented
+        title: Fix GHA
+        type: PullRequestReviewEvent
+        user: jayvdb
+        visibility: public
+      - actor: cubic-dev-ai[bot]
+        date: "2026-12-30T02:48:43Z"
+        number: 2
+        "on": pr
+        repo: edge-toolkit/.github
+        title: Fix GHA
+        type: PullRequestReviewCommentEvent
+        user: jayvdb
+        visibility: public
+      - actor: github-advanced-security[bot]
+        date: "2026-12-30T02:45:22Z"
+        number: 2
+        repo: edge-toolkit/.github
+        review: commented
+        title: Fix GHA
+        type: PullRequestReviewEvent
+        user: jayvdb
+        visibility: public
+      - actor: github-advanced-security[bot]
+        date: "2026-12-30T02:45:21Z"
+        number: 2
+        "on": pr
+        repo: edge-toolkit/.github
+        title: Fix GHA
+        type: PullRequestReviewCommentEvent
+        user: jayvdb
+        visibility: public
+      - actor: coderabbitai[bot]
+        date: "2026-12-30T01:53:18Z"
+        number: 232
+        repo: edge-toolkit/core
+        review: commented
+        title: Add apfmt, not enabled
+        type: PullRequestReviewEvent
+        user: jayvdb
+        visibility: public
+      - actor: coderabbitai[bot]
+        date: "2026-12-30T01:53:16Z"
+        number: 232
+        "on": pr
+        repo: edge-toolkit/core
+        title: Add apfmt, not enabled
+        type: PullRequestReviewCommentEvent
+        user: jayvdb
+        visibility: public
+      - actor: cubic-dev-ai[bot]
+        date: "2026-12-30T01:48:36Z"
+        number: 232
+        repo: edge-toolkit/core
+        review: approved
+        title: Add apfmt, not enabled
+        type: PullRequestReviewEvent
+        user: jayvdb
+        visibility: public
+      - actor: coderabbitai[bot]
+        date: "2026-12-30T01:47:58Z"
+        number: 2
+        repo: edge-toolkit/.github
+        review: commented
+        title: Fix GHA
+        type: PullRequestReviewEvent
+        user: jayvdb
+        visibility: public
+      - actor: coderabbitai[bot]
+        date: "2026-12-30T01:47:56Z"
+        number: 2
+        "on": pr
+        repo: edge-toolkit/.github
+        title: Fix GHA
+        type: PullRequestReviewCommentEvent
+        user: jayvdb
+        visibility: public
+      - actor: coderabbitai[bot]
+        date: "2026-12-30T01:47:56Z"
+        number: 2
+        "on": pr
+        repo: edge-toolkit/.github
+        title: Fix GHA
+        type: PullRequestReviewCommentEvent
+        user: jayvdb
+        visibility: public
+      - actor: cubic-dev-ai[bot]
+        date: "2026-12-30T01:46:33Z"
+        number: 2
+        repo: edge-toolkit/.github
+        review: commented
+        title: Fix GHA
+        type: PullRequestReviewEvent
+        user: jayvdb
+        visibility: public
+      - actor: cubic-dev-ai[bot]
+        date: "2026-12-30T01:46:31Z"
+        number: 2
+        "on": pr
+        repo: edge-toolkit/.github
+        title: Fix GHA
+        type: PullRequestReviewCommentEvent
+        user: jayvdb
+        visibility: public
+      - actor: cubic-dev-ai[bot]
+        date: "2026-12-30T01:46:31Z"
+        number: 2
+        "on": pr
+        repo: edge-toolkit/.github
+        title: Fix GHA
+        type: PullRequestReviewCommentEvent
+        user: jayvdb
+        visibility: public
+      - actor: coderabbitai[bot]
+        date: "2026-12-30T01:43:49Z"
+        number: 2
+        "on": issue
+        repo: edge-toolkit/.github
+        title: Fix GHA
+        type: IssueCommentEvent
+        user: jayvdb
+        visibility: public
+      - action: opened
+        actor: jayvdb
+        date: "2026-12-30T01:43:39Z"
+        files:
+          changed: 15
+        lines:
+          added: 1059
+          deleted: 1127
+        number: 2
+        repo: edge-toolkit/.github
+        title: Fix GHA
+        type: PullRequestEvent
+        user: jayvdb
+        visibility: public
+      - actor: codecov[bot]
+        date: "2026-12-30T01:12:15Z"
+        number: 232
+        "on": issue
+        repo: edge-toolkit/core
+        title: Add apfmt, not enabled
+        type: IssueCommentEvent
+        user: jayvdb
+        visibility: public
+      - actor: flakiness-io[bot]
+        date: "2026-12-30T01:10:07Z"
+        number: 232
+        "on": issue
+        repo: edge-toolkit/core
+        title: Add apfmt, not enabled
+        type: IssueCommentEvent
+        user: jayvdb
+        visibility: public
+      - actor: cubic-dev-ai[bot]
+        date: "2026-12-30T00:22:21Z"
+        number: 232
+        repo: edge-toolkit/core
+        review: approved
+        title: Add apfmt, not enabled
+        type: PullRequestReviewEvent
+        user: jayvdb
+        visibility: public
+      - actor: coderabbitai[bot]
+        date: "2026-12-30T00:13:01Z"
+        number: 232
+        repo: edge-toolkit/core
+        review: commented
+        title: Add apfmt, not enabled
+        type: PullRequestReviewEvent
+        user: jayvdb
+        visibility: public
+      - actor: coderabbitai[bot]
+        date: "2026-12-30T00:12:58Z"
+        number: 232
+        "on": pr
+        repo: edge-toolkit/core
+        title: Add apfmt, not enabled
+        type: PullRequestReviewCommentEvent
+        user: jayvdb
+        visibility: public
+      - actor: cubic-dev-ai[bot]
+        date: "2026-12-30T00:09:40Z"
+        number: 232
+        repo: edge-toolkit/core
+        review: approved
+        title: Add apfmt, not enabled
+        type: PullRequestReviewEvent
+        user: jayvdb
+        visibility: public
+      - actor: codacy-production[bot]
+        date: "2026-12-30T00:08:30Z"
+        number: 232
+        "on": issue
+        repo: edge-toolkit/core
+        title: Add apfmt, not enabled
+        type: IssueCommentEvent
+        user: jayvdb
+        visibility: public
+      - actor: deepsource-io[bot]
+        date: "2026-12-30T00:08:08Z"
+        number: 232
+        "on": issue
+        repo: edge-toolkit/core
+        title: Add apfmt, not enabled
+        type: IssueCommentEvent
+        user: jayvdb
+        visibility: public
+      - actor: coderabbitai[bot]
+        date: "2026-12-30T00:07:45Z"
+        number: 232
+        "on": issue
+        repo: edge-toolkit/core
+        title: Add apfmt, not enabled
+        type: IssueCommentEvent
+        user: jayvdb
+        visibility: public
+      - actor: vercel[bot]
+        date: "2026-12-30T00:07:33Z"
+        number: 232
+        "on": issue
+        repo: edge-toolkit/core
+        title: Add apfmt, not enabled
+        type: IssueCommentEvent
+        user: jayvdb
+        visibility: public
+      - action: opened
+        actor: jayvdb
+        date: "2026-12-30T00:07:29Z"
+        files:
+          changed: 37
+        lines:
+          added: 188
+          deleted: 73
+        number: 232
+        repo: edge-toolkit/core
+        title: Add apfmt, not enabled
+        type: PullRequestEvent
+        user: jayvdb
+        visibility: public
+      - action: merged
+        actor: jayvdb
+        date: "2026-12-29T23:51:56Z"
+        files:
+          changed: 33
+        lines:
+          added: 1566
+          deleted: 1300
+        number: 231
+        repo: edge-toolkit/core
+        title: Rust 1.101
+        type: PullRequestEvent
+        user: jayvdb
+        visibility: public
+      - actor: cubic-dev-ai[bot]
+        date: "2026-12-29T11:16:03Z"
+        number: 231
+        repo: edge-toolkit/core
+        review: approved
+        title: Rust 1.101
+        type: PullRequestReviewEvent
+        user: jayvdb
+        visibility: public
+      - actor: jayvdb
+        branch: rust-release
+        date: "2026-12-29T11:15:04Z"
+        repo: edge-toolkit/core
+        type: PushEvent
+        visibility: public
+      - actor: cubic-dev-ai[bot]
+        date: "2026-12-29T08:34:08Z"
+        number: 231
+        repo: edge-toolkit/core
+        review: commented
+        title: Rust 1.101
+        type: PullRequestReviewEvent
+        user: jayvdb
+        visibility: public
+      - actor: cubic-dev-ai[bot]
+        date: "2026-12-29T08:34:05Z"
+        number: 231
+        "on": pr
+        repo: edge-toolkit/core
+        title: Rust 1.101
+        type: PullRequestReviewCommentEvent
+        user: jayvdb
+        visibility: public
+      - actor: jayvdb
+        branch: rust-release
+        date: "2026-12-29T08:31:50Z"
+        repo: edge-toolkit/core
+        type: PushEvent
+        visibility: public
+      - action: merged
+        actor: jayvdb
+        date: "2026-12-29T07:57:56Z"
+        files:
+          changed: 35
+        lines:
+          added: 4124
+          deleted: 3925
+        number: 1
+        repo: edge-toolkit/.github
+        title: Add profile plugins
+        type: PullRequestEvent
+        user: jayvdb
+        visibility: public
+      - actor: jayvdb
+        date: "2026-12-29T07:57:49Z"
+        number: 1
+        repo: edge-toolkit/.github
+        review: commented
+        title: Add profile plugins
+        type: PullRequestReviewEvent
+        user: jayvdb
+        visibility: public
+      - actor: jayvdb
+        date: "2026-12-29T07:57:47Z"
+        number: 1
+        "on": pr
+        repo: edge-toolkit/.github
+        title: Add profile plugins
+        type: PullRequestReviewCommentEvent
+        user: jayvdb
+        visibility: public
+      - actor: jayvdb
+        date: "2026-12-29T07:57:40Z"
+        number: 1
+        repo: edge-toolkit/.github
+        review: commented
+        title: Add profile plugins
+        type: PullRequestReviewEvent
+        user: jayvdb
+        visibility: public
+      - actor: jayvdb
+        date: "2026-12-29T07:57:38Z"
+        number: 1
+        "on": pr
+        repo: edge-toolkit/.github
+        title: Add profile plugins
+        type: PullRequestReviewCommentEvent
+        user: jayvdb
+        visibility: public
+      - actor: cubic-dev-ai[bot]
+        date: "2026-12-29T07:43:58Z"
+        number: 1
+        repo: edge-toolkit/.github
+        review: commented
+        title: Add profile plugins
+        type: PullRequestReviewEvent
+        user: jayvdb
+        visibility: public
+      - actor: cubic-dev-ai[bot]
+        date: "2026-12-29T07:43:56Z"
+        number: 1
+        "on": pr
+        repo: edge-toolkit/.github
+        title: Add profile plugins
+        type: PullRequestReviewCommentEvent
+        user: jayvdb
+        visibility: public
+      - actor: cubic-dev-ai[bot]
+        date: "2026-12-29T07:43:56Z"
+        number: 1
+        "on": pr
+        repo: edge-toolkit/.github
+        title: Add profile plugins
+        type: PullRequestReviewCommentEvent
+        user: jayvdb
+        visibility: public
+      - actor: sonarqubecloud[bot]
+        date: "2026-12-29T07:41:39Z"
+        number: 1
+        "on": issue
+        repo: edge-toolkit/.github
+        title: Add profile plugins
+        type: IssueCommentEvent
+        user: jayvdb
+        visibility: public
+      - actor: jayvdb
+        branch: openhub
+        date: "2026-12-29T07:41:20Z"
+        repo: edge-toolkit/.github
+        type: PushEvent
+        visibility: public
+      - actor: cubic-dev-ai[bot]
         date: "2026-12-29T07:22:21Z"
         number: 1
         repo: edge-toolkit/.github
@@ -119,15 +535,6 @@ plugins:
         repo: edge-toolkit/.github
         title: Add profile plugins
         type: PullRequestReviewCommentEvent
-        user: jayvdb
-        visibility: public
-      - actor: sonarqubecloud[bot]
-        date: "2026-12-29T07:19:18Z"
-        number: 1
-        "on": issue
-        repo: edge-toolkit/.github
-        title: Add profile plugins
-        type: IssueCommentEvent
         user: jayvdb
         visibility: public
       - actor: jayvdb
@@ -180,6 +587,12 @@ plugins:
         title: Rust 1.101
         type: IssueCommentEvent
         user: jayvdb
+        visibility: public
+      - actor: jayvdb
+        branch: rust-release
+        date: "2026-12-29T07:04:42Z"
+        repo: edge-toolkit/core
+        type: PushEvent
         visibility: public
       - actor: coderabbitai[bot]
         date: "2026-12-29T07:04:01Z"
@@ -446,15 +859,21 @@ plugins:
         actor: jayvdb
         date: "2026-12-29T06:55:37Z"
         files:
-          changed: 34
+          changed: 35
         lines:
-          added: 5615
-          deleted: 2512
+          added: 4124
+          deleted: 3925
         number: 1
         repo: edge-toolkit/.github
         title: Add profile plugins
         type: PullRequestEvent
         user: jayvdb
+        visibility: public
+      - actor: jayvdb
+        branch: openhub
+        date: "2026-12-29T06:55:14Z"
+        repo: edge-toolkit/.github
+        type: PushEvent
         visibility: public
       - actor: coderabbitai[bot]
         date: "2026-12-29T05:43:35Z"
@@ -540,456 +959,6 @@ plugins:
         type: PullRequestReviewCommentEvent
         user: jayvdb
         visibility: public
-      - actor: coderabbitai[bot]
-        date: "2026-12-25T06:56:09Z"
-        number: 231
-        "on": pr
-        repo: edge-toolkit/core
-        title: Rust 1.101
-        type: PullRequestReviewCommentEvent
-        user: jayvdb
-        visibility: public
-      - actor: coderabbitai[bot]
-        date: "2026-12-24T23:59:34Z"
-        number: 231
-        repo: edge-toolkit/core
-        review: commented
-        title: Rust 1.101
-        type: PullRequestReviewEvent
-        user: jayvdb
-        visibility: public
-      - actor: coderabbitai[bot]
-        date: "2026-12-24T23:59:32Z"
-        number: 231
-        "on": pr
-        repo: edge-toolkit/core
-        title: Rust 1.101
-        type: PullRequestReviewCommentEvent
-        user: jayvdb
-        visibility: public
-      - actor: coderabbitai[bot]
-        date: "2026-12-24T23:59:32Z"
-        number: 231
-        "on": pr
-        repo: edge-toolkit/core
-        title: Rust 1.101
-        type: PullRequestReviewCommentEvent
-        user: jayvdb
-        visibility: public
-      - actor: coderabbitai[bot]
-        date: "2026-12-24T23:59:32Z"
-        number: 231
-        "on": pr
-        repo: edge-toolkit/core
-        title: Rust 1.101
-        type: PullRequestReviewCommentEvent
-        user: jayvdb
-        visibility: public
-      - actor: coderabbitai[bot]
-        date: "2026-12-24T23:59:32Z"
-        number: 231
-        "on": pr
-        repo: edge-toolkit/core
-        title: Rust 1.101
-        type: PullRequestReviewCommentEvent
-        user: jayvdb
-        visibility: public
-      - actor: flakiness-io[bot]
-        date: "2026-12-24T23:49:24Z"
-        number: 231
-        "on": issue
-        repo: edge-toolkit/core
-        title: Rust 1.101
-        type: IssueCommentEvent
-        user: jayvdb
-        visibility: public
-      - actor: codecov[bot]
-        date: "2026-12-24T23:12:22Z"
-        number: 231
-        "on": issue
-        repo: edge-toolkit/core
-        title: Rust 1.101
-        type: IssueCommentEvent
-        user: jayvdb
-        visibility: public
-      - actor: coderabbitai[bot]
-        date: "2026-12-24T23:01:47Z"
-        number: 231
-        repo: edge-toolkit/core
-        review: commented
-        title: Rust 1.101
-        type: PullRequestReviewEvent
-        user: jayvdb
-        visibility: public
-      - actor: coderabbitai[bot]
-        date: "2026-12-24T23:01:44Z"
-        number: 231
-        "on": pr
-        repo: edge-toolkit/core
-        title: Rust 1.101
-        type: PullRequestReviewCommentEvent
-        user: jayvdb
-        visibility: public
-      - actor: coderabbitai[bot]
-        date: "2026-12-24T23:01:44Z"
-        number: 231
-        "on": pr
-        repo: edge-toolkit/core
-        title: Rust 1.101
-        type: PullRequestReviewCommentEvent
-        user: jayvdb
-        visibility: public
-      - actor: cubic-dev-ai[bot]
-        date: "2026-12-24T22:57:24Z"
-        number: 231
-        repo: edge-toolkit/core
-        review: commented
-        title: Rust 1.101
-        type: PullRequestReviewEvent
-        user: jayvdb
-        visibility: public
-      - actor: cubic-dev-ai[bot]
-        date: "2026-12-24T22:57:21Z"
-        number: 231
-        "on": pr
-        repo: edge-toolkit/core
-        title: Rust 1.101
-        type: PullRequestReviewCommentEvent
-        user: jayvdb
-        visibility: public
-      - actor: cubic-dev-ai[bot]
-        date: "2026-12-24T22:57:21Z"
-        number: 231
-        "on": pr
-        repo: edge-toolkit/core
-        title: Rust 1.101
-        type: PullRequestReviewCommentEvent
-        user: jayvdb
-        visibility: public
-      - actor: cubic-dev-ai[bot]
-        date: "2026-12-24T22:57:21Z"
-        number: 231
-        "on": pr
-        repo: edge-toolkit/core
-        title: Rust 1.101
-        type: PullRequestReviewCommentEvent
-        user: jayvdb
-        visibility: public
-      - actor: cubic-dev-ai[bot]
-        date: "2026-12-24T22:57:21Z"
-        number: 231
-        "on": pr
-        repo: edge-toolkit/core
-        title: Rust 1.101
-        type: PullRequestReviewCommentEvent
-        user: jayvdb
-        visibility: public
-      - actor: codacy-production[bot]
-        date: "2026-12-24T22:55:52Z"
-        number: 231
-        "on": issue
-        repo: edge-toolkit/core
-        title: Rust 1.101
-        type: IssueCommentEvent
-        user: jayvdb
-        visibility: public
-      - actor: deepsource-io[bot]
-        date: "2026-12-24T22:55:30Z"
-        number: 231
-        repo: edge-toolkit/core
-        review: commented
-        title: Rust 1.101
-        type: PullRequestReviewEvent
-        user: jayvdb
-        visibility: public
-      - actor: deepsource-io[bot]
-        date: "2026-12-24T22:55:28Z"
-        number: 231
-        "on": pr
-        repo: edge-toolkit/core
-        title: Rust 1.101
-        type: PullRequestReviewCommentEvent
-        user: jayvdb
-        visibility: public
-      - actor: deepsource-io[bot]
-        date: "2026-12-24T22:53:33Z"
-        number: 231
-        "on": issue
-        repo: edge-toolkit/core
-        title: Rust 1.101
-        type: IssueCommentEvent
-        user: jayvdb
-        visibility: public
-      - actor: coderabbitai[bot]
-        date: "2026-12-24T22:52:23Z"
-        number: 231
-        "on": issue
-        repo: edge-toolkit/core
-        title: Rust 1.101
-        type: IssueCommentEvent
-        user: jayvdb
-        visibility: public
-      - actor: vercel[bot]
-        date: "2026-12-24T22:52:15Z"
-        number: 231
-        "on": issue
-        repo: edge-toolkit/core
-        title: Rust 1.101
-        type: IssueCommentEvent
-        user: jayvdb
-        visibility: public
-      - action: opened
-        actor: jayvdb
-        date: "2026-12-24T22:52:11Z"
-        files:
-          changed: 33
-        lines:
-          added: 1532
-          deleted: 1295
-        number: 231
-        repo: edge-toolkit/core
-        title: Rust 1.101
-        type: PullRequestEvent
-        user: jayvdb
-        visibility: public
-      - actor: jayvdb
-        date: "2026-12-24T22:52:02Z"
-        ref:
-          name: rust-release
-          type: branch
-        repo: edge-toolkit/core
-        type: CreateEvent
-        visibility: public
-      - actor: jayvdb
-        date: "2026-12-24T21:46:35Z"
-        ref:
-          name: app-linux
-          type: branch
-        repo: edge-toolkit/core
-        type: DeleteEvent
-        visibility: public
-      - actor: jayvdb
-        branch: main
-        date: "2026-12-24T21:46:33Z"
-        repo: edge-toolkit/core
-        type: PushEvent
-        visibility: public
-      - action: merged
-        actor: jayvdb
-        date: "2026-12-24T21:46:32Z"
-        files:
-          changed: 50
-        lines:
-          added: 2531
-          deleted: 160
-        number: 230
-        repo: edge-toolkit/core
-        title: App linux support
-        type: PullRequestEvent
-        user: jayvdb
-        visibility: public
-      - actor: cubic-dev-ai[bot]
-        date: "2026-12-24T11:05:59Z"
-        number: 230
-        repo: edge-toolkit/core
-        review: commented
-        title: App linux support
-        type: PullRequestReviewEvent
-        user: jayvdb
-        visibility: public
-      - actor: cubic-dev-ai[bot]
-        date: "2026-12-24T11:05:59Z"
-        number: 230
-        repo: edge-toolkit/core
-        review: approved
-        title: App linux support
-        type: PullRequestReviewEvent
-        user: jayvdb
-        visibility: public
-      - actor: cubic-dev-ai[bot]
-        date: "2026-12-24T11:05:57Z"
-        number: 230
-        "on": pr
-        repo: edge-toolkit/core
-        title: App linux support
-        type: PullRequestReviewCommentEvent
-        user: jayvdb
-        visibility: public
-      - actor: jayvdb
-        date: "2026-12-24T11:05:23Z"
-        number: 230
-        repo: edge-toolkit/core
-        review: commented
-        title: App linux support
-        type: PullRequestReviewEvent
-        user: jayvdb
-        visibility: public
-      - actor: jayvdb
-        date: "2026-12-24T11:05:21Z"
-        number: 230
-        "on": pr
-        repo: edge-toolkit/core
-        title: App linux support
-        type: PullRequestReviewCommentEvent
-        user: jayvdb
-        visibility: public
-      - actor: coderabbitai[bot]
-        date: "2026-12-24T10:34:58Z"
-        number: 230
-        repo: edge-toolkit/core
-        review: commented
-        title: App linux support
-        type: PullRequestReviewEvent
-        user: jayvdb
-        visibility: public
-      - actor: coderabbitai[bot]
-        date: "2026-12-24T10:34:48Z"
-        number: 230
-        "on": pr
-        repo: edge-toolkit/core
-        title: App linux support
-        type: PullRequestReviewCommentEvent
-        user: jayvdb
-        visibility: public
-      - actor: coderabbitai[bot]
-        date: "2026-12-24T10:34:48Z"
-        number: 230
-        "on": pr
-        repo: edge-toolkit/core
-        title: App linux support
-        type: PullRequestReviewCommentEvent
-        user: jayvdb
-        visibility: public
-      - actor: cubic-dev-ai[bot]
-        date: "2026-12-24T10:31:05Z"
-        number: 230
-        repo: edge-toolkit/core
-        review: commented
-        title: App linux support
-        type: PullRequestReviewEvent
-        user: jayvdb
-        visibility: public
-      - actor: cubic-dev-ai[bot]
-        date: "2026-12-24T07:39:55Z"
-        number: 230
-        "on": pr
-        repo: edge-toolkit/core
-        title: App linux support
-        type: PullRequestReviewCommentEvent
-        user: jayvdb
-        visibility: public
-      - actor: cubic-dev-ai[bot]
-        date: "2026-12-24T07:39:55Z"
-        number: 230
-        "on": pr
-        repo: edge-toolkit/core
-        title: App linux support
-        type: PullRequestReviewCommentEvent
-        user: jayvdb
-        visibility: public
-      - actor: cubic-dev-ai[bot]
-        date: "2026-12-24T06:50:30Z"
-        number: 230
-        "on": pr
-        repo: edge-toolkit/core
-        title: App linux support
-        type: PullRequestReviewCommentEvent
-        user: jayvdb
-        visibility: public
-      - actor: cubic-dev-ai[bot]
-        date: "2026-12-24T06:50:30Z"
-        number: 230
-        "on": pr
-        repo: edge-toolkit/core
-        title: App linux support
-        type: PullRequestReviewCommentEvent
-        user: jayvdb
-        visibility: public
-      - actor: cubic-dev-ai[bot]
-        date: "2026-12-24T04:37:21Z"
-        number: 230
-        "on": pr
-        repo: edge-toolkit/core
-        title: App linux support
-        type: PullRequestReviewCommentEvent
-        user: jayvdb
-        visibility: public
-      - actor: cubic-dev-ai[bot]
-        date: "2026-12-24T04:37:21Z"
-        number: 230
-        "on": pr
-        repo: edge-toolkit/core
-        title: App linux support
-        type: PullRequestReviewCommentEvent
-        user: jayvdb
-        visibility: public
-      - actor: cubic-dev-ai[bot]
-        date: "2026-12-24T04:37:21Z"
-        number: 230
-        "on": pr
-        repo: edge-toolkit/core
-        title: App linux support
-        type: PullRequestReviewCommentEvent
-        user: jayvdb
-        visibility: public
-      - actor: cubic-dev-ai[bot]
-        date: "2026-12-24T04:37:21Z"
-        number: 230
-        "on": pr
-        repo: edge-toolkit/core
-        title: App linux support
-        type: PullRequestReviewCommentEvent
-        user: jayvdb
-        visibility: public
-      - actor: cubic-dev-ai[bot]
-        date: "2026-12-24T04:37:20Z"
-        number: 230
-        "on": pr
-        repo: edge-toolkit/core
-        title: App linux support
-        type: PullRequestReviewCommentEvent
-        user: jayvdb
-        visibility: public
-      - actor: cubic-dev-ai[bot]
-        date: "2026-12-24T04:37:20Z"
-        number: 230
-        "on": pr
-        repo: edge-toolkit/core
-        title: App linux support
-        type: PullRequestReviewCommentEvent
-        user: jayvdb
-        visibility: public
-      - actor: cubic-dev-ai[bot]
-        date: "2026-12-24T04:37:20Z"
-        number: 230
-        "on": pr
-        repo: edge-toolkit/core
-        title: App linux support
-        type: PullRequestReviewCommentEvent
-        user: jayvdb
-        visibility: public
-      - actor: jayvdb
-        date: "2026-12-24T02:44:59Z"
-        ref:
-          name: app-linux
-          type: branch
-        repo: edge-toolkit/core
-        type: CreateEvent
-        visibility: public
-      - actor: jayvdb
-        branch: dart-ignore-rule
-        date: "2026-12-23T22:53:51Z"
-        repo: edge-toolkit/core
-        type: PushEvent
-        visibility: public
-      - actor: jayvdb
-        date: "2026-12-23T07:13:18Z"
-        ref:
-          name: dart-ignore-rule
-          type: branch
-        repo: edge-toolkit/core
-        type: CreateEvent
-        visibility: public
     mode: user
   effort:
     costs: true
@@ -1001,45 +970,45 @@ plugins:
     owners:
       - estimates:
           basic:
-            cost: 5407977.974762822
-            effort_months: 480.40169622666565
-            schedule_months: 23.60594991225338
-            staff: 24.016861862683513
+            cost: 5431104.310868707
+            effort_months: 482.45605575708936
+            schedule_months: 23.59135064612868
+            staff: 24.31665447097396
           cocomo:
-            cost: 8282747.607786094
-            effort_months: 735.773336867613
-            schedule_months: 27.63234022150987
-            staff: 30.31250045435292
+            cost: 8312066.242682504
+            effort_months: 738.3777709095071
+            schedule_months: 27.61736441127198
+            staff: 30.620199674788772
           seer:
-            cost: 9916961.122109465
-            effort_months: 880.9438512338295
-            schedule_months: 18.90801343754873
-            staff: 53.28229503656712
+            cost: 9939249.746524163
+            effort_months: 882.923795128821
+            schedule_months: 18.896290344685674
+            staff: 53.762824456215085
         lines:
-          blank: 16634
-          bytes: 8145511
-          code: 160044
-          comment: 21016
-          files: 1071
+          blank: 16781
+          bytes: 8167269
+          code: 160858
+          comment: 21230
+          files: 1070
         name: edge-toolkit
         repositories: 4
     repositories:
       - estimates:
           basic:
-            cost: 4144138.461065132
-            effort_months: 368.1322585603109
-            schedule_months: 23.60594991225338
-            staff: 15.59489281002078
+            cost: 4137397.2012909385
+            effort_months: 367.533418726765
+            schedule_months: 23.59135064612868
+            staff: 15.579159677620105
           cocomo:
-            cost: 6442155.407861921
-            effort_months: 572.2697835928935
-            schedule_months: 27.63234022150987
-            staff: 20.710145395047682
+            cost: 6431180.36562355
+            effort_months: 571.2948482414411
+            schedule_months: 27.61736441127198
+            staff: 20.686074157325024
           seer:
-            cost: 7926780.928181166
-            effort_months: 704.1520918328863
-            schedule_months: 18.90801343754873
-            staff: 37.2409345994295
+            cost: 7912046.098501636
+            effort_months: 702.8431669066586
+            schedule_months: 18.896290344685674
+            staff: 37.19476966569386
         languages:
           Awk:
             blank: 14
@@ -1168,11 +1137,11 @@ plugins:
             comment: 64
             files: 3
           Rust:
-            blank: 8299
-            bytes: 4150188
-            code: 78768
-            comment: 14413
-            files: 458
+            blank: 8255
+            bytes: 4146742
+            code: 78581
+            comment: 14442
+            files: 451
           Shell:
             blank: 2
             bytes: 5318
@@ -1198,11 +1167,11 @@ plugins:
             comment: 44
             files: 8
         lines:
-          blank: 13622
-          bytes: 6161461
-          code: 120700
-          comment: 19402
-          files: 856
+          blank: 13578
+          bytes: 6158015
+          code: 120513
+          comment: 19431
+          files: 849
         name: edge-toolkit/core
       - estimates:
           basic:
@@ -1272,20 +1241,20 @@ plugins:
         name: edge-toolkit/research
       - estimates:
           basic:
-            cost: 63599.76117570655
-            effort_months: 5.649696298875969
-            schedule_months: 4.827358446492504
-            staff: 1.1703494491860171
+            cost: 93467.3570557852
+            effort_months: 8.302895662845575
+            schedule_months: 5.587882292813655
+            staff: 1.485875189877136
           cocomo:
-            cost: 81131.73490652723
-            effort_months: 7.207097227243651
-            schedule_months: 6.876736756957514
-            staff: 1.048040296140738
+            cost: 121425.4120413081
+            effort_months: 10.78646662059021
+            schedule_months: 7.817352189045846
+            staff: 1.3798107542992457
           seer:
-            cost: 66985.10749666858
-            effort_months: 5.950423506437532
-            schedule_months: 3.851291311636291
-            staff: 1.5450463299047057
+            cost: 104008.5615908971
+            effort_months: 9.239292327656708
+            schedule_months: 4.459676059936173
+            staff: 2.071740683288315
         languages:
           Go Template:
             blank: 0
@@ -1295,16 +1264,22 @@ plugins:
             files: 1
           HTML:
             blank: 0
-            bytes: 101424
-            code: 1877
+            bytes: 41982
+            code: 854
             comment: 0
             files: 1
+          Rust:
+            blank: 191
+            bytes: 84646
+            code: 2024
+            comment: 185
+            files: 6
         lines:
-          blank: 0
-          bytes: 117080
-          code: 2260
-          comment: 0
-          files: 2
+          blank: 191
+          bytes: 142284
+          code: 3261
+          comment: 185
+          files: 8
         name: edge-toolkit/.github
       - estimates:
           basic:
@@ -1343,36 +1318,36 @@ plugins:
     total:
       estimates:
         basic:
-          cost: 5407977.974762822
-          effort_months: 480.40169622666565
-          schedule_months: 23.60594991225338
-          staff: 24.016861862683513
+          cost: 5431104.310868707
+          effort_months: 482.45605575708936
+          schedule_months: 23.59135064612868
+          staff: 24.31665447097396
         cocomo:
-          cost: 8282747.607786094
-          effort_months: 735.773336867613
-          schedule_months: 27.63234022150987
-          staff: 30.31250045435292
+          cost: 8312066.242682504
+          effort_months: 738.3777709095071
+          schedule_months: 27.61736441127198
+          staff: 30.620199674788772
         seer:
-          cost: 9916961.122109465
-          effort_months: 880.9438512338295
-          schedule_months: 18.90801343754873
-          staff: 53.28229503656712
+          cost: 9939249.746524163
+          effort_months: 882.923795128821
+          schedule_months: 18.896290344685674
+          staff: 53.762824456215085
       lines:
-        blank: 16634
-        bytes: 8145511
-        code: 160044
-        comment: 21016
-        files: 1071
+        blank: 16781
+        bytes: 8167269
+        code: 160858
+        comment: 21230
+        files: 1070
       repositories: 4
   habits:
     charts:
       days:
         - 0
         - 0
-        - 1
+        - 6
+        - 0
         - 0
         - 1
-        - 2
         - 0
       hours:
         - 0
@@ -1380,21 +1355,21 @@ plugins:
         - 0
         - 0
         - 0
+        - 0
+        - 0
+        - 0
+        - 0
+        - 0
+        - 0
+        - 0
+        - 0
+        - 0
+        - 1
+        - 3
         - 1
         - 1
         - 0
-        - 0
-        - 0
-        - 0
-        - 0
-        - 0
-        - 0
-        - 0
         - 1
-        - 0
-        - 1
-        - 0
-        - 0
         - 0
         - 0
         - 0
@@ -1403,7 +1378,7 @@ plugins:
     days: 30
     facts:
       charsPerLine: 0
-      commitsPerDay: 0.13333333333333333
+      commitsPerDay: 0.23333333333333334
       indentStyle: spaces
       linesPerCommit: 0
     factsEnabled: true
@@ -1428,52 +1403,52 @@ plugins:
       - percentage
     favorites:
       - color: '#dea584'
-        count: 2
+        count: 3
         name: Rust
-        size: 4244201
-        value: 0.5605806569208092
+        size: 4325401
+        value: 0.5696685481765843
       - color: '#3572A5'
         count: 2
         name: Python
         size: 1827757
-        value: 0.24141298203162562
+        value: 0.2407211901531417
       - color: '#f1e05a'
         count: 2
         name: JavaScript
         size: 631807
-        value: 0.0834500493985006
+        value: 0.08321091533890226
       - color: '#00B4AB'
         count: 1
         name: Dart
         size: 496423
-        value: 0.06556832050381188
-      - color: '#e34c26'
-        count: 3
-        name: HTML
-        size: 158739
-        value: 0.02096649355177861
+        value: 0.06538042824040234
       - color: '#ec915c'
         count: 2
         name: Zig
         size: 116615
-        value: 0.01540269023705997
+        value: 0.015358552362107555
+      - color: '#e34c26'
+        count: 3
+        name: HTML
+        size: 99297
+        value: 0.013077718766026616
       - color: '#555555'
         count: 2
         name: C
         size: 70372
-        value: 0.009294843007866777
+        value: 0.009268207750514366
       - color: '#00ADD8'
         count: 1
         name: Go Template
         size: 15656
-        value: 0.00206786878490255
+        value: 0.0020619431100729396
     mode: user
     mostly:
       color: '#dea584'
-      count: 2
+      count: 3
       name: Rust
-      size: 4244201
-      value: 0.5605806569208092
+      size: 4325401
+      value: 0.5696685481765843
     other:
       color: '#cccccc'
       count: 0
@@ -1484,81 +1459,23 @@ plugins:
       - most-used
       - recently-used
     unique: 11
-  languages.indepth:
-    analyzed:
-      - edge-toolkit/.github
-      - edge-toolkit/core
-      - edge-toolkit/docs
-      - edge-toolkit/research
-    other:
-      color: '#cccccc'
-      count: 0
-      name: Other
-      size: 0
-      value: 0
-    repositories:
-      edge-toolkit/.github:
-        bytes: {}
-        missed:
-          bytes: 0
-          lines: 0
-      edge-toolkit/core:
-        bytes: {}
-        missed:
-          bytes: 0
-          lines: 0
-      edge-toolkit/docs:
-        bytes: {}
-        missed:
-          bytes: 0
-          lines: 0
-      edge-toolkit/research:
-        bytes: {}
-        missed:
-          bytes: 0
-          lines: 0
-    total:
-      bytes: {}
-      missed:
-        bytes: 0
-        lines: 0
   languages.recent:
-    commits: 4
+    commits: 0
     days: 30
-    favorites:
-      - color: '#00B4AB'
-        count: 37
-        name: Dart
-        size: 1819
-        value: 0.7308155885897951
-      - color: '#7d9199'
-        count: 2
-        name: Open Policy Agent
-        size: 569
-        value: 0.22860586580956208
-      - color: '#A97BFF'
-        count: 2
-        name: Kotlin
-        size: 61
-        value: 0.02450783447167537
-      - color: '#c30e9b'
-        count: 2
-        name: Awk
-        size: 40
-        value: 0.016070711128967456
-    files: 169
-    latest: 4
-    load: 4
+    favorites: []
+    files: 0
+    latest: 0
+    load: 7
     other:
-      color: '#cccccc'
+      color: ""
       count: 0
-      name: Other
+      name: ""
       size: 0
       value: 0
     repos:
       - edge-toolkit/.github
       - edge-toolkit/core
-    total: 16929
+    total: 0
   people:
     counts:
       members: 5
@@ -1598,7 +1515,7 @@ plugins:
           - color: '#dea584'
             count: 0
             name: Rust
-            size: 4150188
+            size: 4146742
             value: 0
           - color: '#f1e05a'
             count: 0
@@ -1640,7 +1557,7 @@ plugins:
           nickname: ""
           spdxID: Apache-2.0
         nameWithOwner: edge-toolkit/core
-        pullRequests: 231
+        pullRequests: 232
         stars: 7
         uRL: https://github.com/edge-toolkit/core
         visibility: public
@@ -1726,9 +1643,6 @@ plugins:
   stargazers:
     charts:
       series:
-        - count: 6
-          date: "2026-10-01T00:00:00Z"
-          new: 1
         - count: 6
           date: "2026-10-02T00:00:00Z"
         - count: 6
@@ -1910,6 +1824,8 @@ plugins:
           date: "2026-12-28T00:00:00Z"
         - count: 9
           date: "2026-12-29T00:00:00Z"
+        - count: 9
+          date: "2026-12-30T00:00:00Z"
       type: classic
     list: []
     mode: user
@@ -1938,7 +1854,7 @@ user:
     totalCount: 0
   repositories:
     totalCount: 4
-    totalDiskUsage: 17786
+    totalDiskUsage: 18063
   sponsorshipsAsMaintainer:
     totalCount: 0
   sponsorshipsAsSponsor:

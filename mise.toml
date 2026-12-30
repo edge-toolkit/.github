@@ -1,3 +1,6 @@
+# The per-tool libc option below needs this; older mise would silently pick gnu builds.
+min_version = "2026.11.10"
+
 [tools]
 "aqua:gitleaks/gitleaks" = "latest"
 "aqua:koalaman/shellcheck" = "latest"
@@ -7,8 +10,11 @@ dprint = "latest"
 editorconfig-checker = "latest"
 gh = "latest"
 "github:owenlamont/ryl" = "latest"
-# The release's prebuilt metrics-cli: Go cannot install the v6 tags from source, as go.mod has no /v6 module path.
-"github:mjun0812/github-metrics" = "6.4.0"
+# The fork branch org-gha-fix carrying the Actions-token organization fix; [env] below
+# fetches the module from the fork. Pin back to the "github:" release backend once the
+# fix is in an upstream release. Built from source by commit SHA, as Go cannot install
+# the v6 tags (go.mod has no /v6 module path).
+"go:github.com/mjun0812/github-metrics/cmd/metrics-cli" = "a3c5a00d0996472f54c4f302175c35d809725cc0"
 "pipx:djlint" = "latest"
 go = "latest"
 # Builds the Open Hub WASM plugin (wasm/openhub/) for metrics-cli.
@@ -19,18 +25,28 @@ typos = "latest"
 uv = "latest"
 zizmor = "latest"
 
-# lychee takes its musl build on Linux, as the gnu one needs a newer glibc than older hosts carry.
+# Pinned: the v0.25.0 release dropped half its targets (no macOS arm64, no musl);
+# lychee-v0.24.2 is the last complete one. musl on Linux, as the gnu build needs
+# a newer glibc than older hosts carry.
 [tools."github:lycheeverse/lychee"]
-asset_pattern = "{{ vars.musl_pattern }}"
-version = "latest"
+libc = "musl"
+version = "lychee-v0.24.2"
 
 # The Markdown linter behind rumdl-check; musl on Linux for the same reason as lychee.
 [tools."github:rvben/rumdl"]
-asset_pattern = "{{ vars.musl_pattern }}"
+libc = "musl"
 version = "latest"
 
+# metrics-cli is taken from the jayvdb fork until the Actions-token organization fix
+# is released upstream: GOPRIVATE makes go fetch the module with git rather than the
+# module proxy, and the git url rewrite points that fetch at the fork.
+[env]
+GIT_CONFIG_COUNT = "1"
+GIT_CONFIG_KEY_0 = "url.https://github.com/jayvdb/github-metrics.insteadOf"
+GIT_CONFIG_VALUE_0 = "https://github.com/mjun0812/github-metrics"
+GOPRIVATE = "github.com/mjun0812/github-metrics"
+
 [vars]
-musl_pattern = '{% raw %}*-{{ x86_64_arch }}-*{{ os(linux="musl.t", macos="darwin.t", windows="msvc.z") }}*{% endraw %}'
 tmpl_files = "git ls-files -z --cached --others --exclude-standard '*.tmpl'"
 toml_files = "git ls-files -z --cached --others --exclude-standard '*.toml'"
 
